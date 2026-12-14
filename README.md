@@ -12,6 +12,7 @@ Each module answers a concrete trading question with a measured result and the t
 | 6 | Implied volatility | robust solver; real SPX smile: 11.2-point 90/110 skew ([doc](docs/03_implied_vol_and_spx_smile.md)) |
 | 7 | Volatility surface | SVI fit, Durrleman arbitrage check, risk-neutral density of the S&P 500 ([doc](docs/04_svi_and_risk_neutral_density.md)) |
 | 2 | Lattice methods | CRR, Jarrow-Rudd, Tian, Leisen-Reimer, trinomial, BBS, Richardson; early exercise on SPX-like puts ([doc](docs/05_lattice_methods.md)) |
+| 4 | Monte Carlo | exact and discretized paths, antithetics, control variates, Sobol, pathwise and LR Greeks, barrier corrections; SPX barrier price moves 7x with the vol choice ([doc](docs/06_monte_carlo_and_barriers.md)) |
 | 17 | Engineering and validation | in progress |
 | 1 | Closed forms | Black-Scholes-Merton, Black-76, Bachelier and 15 Greeks done ([doc](docs/01_black_family.md)) |
 
