@@ -15,6 +15,7 @@ Each module answers a concrete trading question with a measured result and the t
 | 4 | Monte Carlo | exact and discretized paths, antithetics, control variates, Sobol, pathwise and LR Greeks, barrier corrections; SPX barrier price moves 7x with the vol choice ([doc](docs/06_monte_carlo_and_barriers.md)) |
 | 8 | Volatility analytics | 5 realized vol estimators, GARCH, HAR, vol cones; 20-year variance risk premium of 3.5 vol pts ([doc](docs/07_realized_vol_and_variance_risk_premium.md)) |
 | 10 | Book risk | cash Greeks, scenario grids, P&L explain, stress replays, VaR/ES; a short-vol SPX book loses $26M on 16 Mar 2020 ([doc](docs/08_book_risk_and_stress.md)) |
+| 11 | Hedging | discrete error, cost-risk frontier, Whalley-Wilmott, gamma scalping SPX 2004-2026 (−19% of premium per month), minimum-variance delta, gap risk ([doc](docs/09_hedging.md)) |
 | 17 | Engineering and validation | in progress |
 | 1 | Closed forms | Black-Scholes-Merton, Black-76, Bachelier and 15 Greeks done ([doc](docs/01_black_family.md)) |
 

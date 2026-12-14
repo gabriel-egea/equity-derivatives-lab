@@ -179,15 +179,16 @@ This is where views are formed: is volatility rich or cheap, is skew too steep, 
 
 ## Part 11. Hedging
 
-- [ ] [core] Delta, delta-gamma, delta-vega hedging
-- [ ] [adv] Hedge optimization across available instruments (least squares on Greeks with transaction costs)
-- [ ] [core] Discrete hedging error theory (Boyle-Emanuel, Derman-Kamal); vol mismatch P&L and the risk floor
-- [ ] [adv] Transaction costs: Leland, Hoggard-Whalley-Wilmott, Whalley-Wilmott bands, Zakamouline
-- [ ] [adv] Smile-adjusted (minimum variance) delta
+- [x] [core] Delta, delta-gamma, delta-vega hedging
+- [x] [adv] Hedge optimization across available instruments (least squares on Greeks with transaction costs)
+- [x] [core] Discrete hedging error theory (Boyle-Emanuel, Derman-Kamal); vol mismatch P&L and the risk floor
+- [x] [adv] Transaction costs: Leland, Whalley-Wilmott bands
+- [ ] [adv] Transaction costs: Hoggard-Whalley-Wilmott, Zakamouline
+- [x] [adv] Smile-adjusted (minimum variance) delta
 - [ ] [adv] Static hedging: Carr-Madan replication, static barrier replication (Derman-Ergener-Kani), put-call symmetry (Carr-Bowie)
-- [ ] [core] Gamma scalping
+- [x] [core] Gamma scalping
 - [ ] [adv] Hedging with futures vs stock; cross-hedging a single stock with an index (beta, basis risk)
-- [ ] [adv] Gap risk: what cannot be hedged under jumps
+- [x] [adv] Gap risk: what cannot be hedged under jumps
 - [ ] [expert] Deep hedging (Buehler et al.)
 
 **Observe:** risk reduction per strategy at equal cost; optimal rebalancing frequency vs costs; gamma scalping P&L vs realized vol; residual risk after a gap.
