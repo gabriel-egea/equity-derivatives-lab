@@ -124,7 +124,7 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 - [ ] [adv] Arbitrage-free SVI wings: fit constrained by g ≥ 0 on a wide log-moneyness axis (the current fit fails beyond 2x the forward, see doc 12)
 - [x] [core] Risk-neutral density (Breeden-Litzenberger)
 - [ ] [adv] Risk-neutral moments: model-free implied variance, skewness and kurtosis (Bakshi-Kapadia-Madan)
-- [ ] [adv] Replicating the VIX calculation from an SPX chain
+- [x] [adv] Replicating the VIX calculation from an SPX chain
 - [x] [core] Fit diagnostics: residuals in vol and in vega-scaled price, share of fitted vols inside the bid-ask
 
 **Observe:** fit quality of each parameterization; arbitrages present in raw quotes; implied density vs lognormal; our VIX replica vs the published index.
@@ -223,14 +223,18 @@ This is where views are formed: is volatility rich or cheap, is skew too steep, 
 
 ## Part 13. Volatility strategies and backtesting
 
-- [ ] [core] Structure builder: straddle, strangle, butterfly, condor, risk reversal, calendar, diagonal, ratio spreads, seagull; payoff and Greeks profiles
-- [ ] [adv] Variance swaps: replication (Demeterfi-Derman-Kamal-Zou), discrete monitoring, caps
-- [ ] [adv] Volatility swaps and the convexity adjustment (Brockhaus-Long); corridor variance; gamma swaps
+- [x] [core] Structure builder: straddle, strangle, butterfly, condor, risk reversal, calendar, diagonal, ratio spreads, seagull; payoff and Greeks profiles
+- [x] [adv] Variance swaps: replication (Demeterfi-Derman-Kamal-Zou)
+- [ ] [adv] Variance swaps: discrete monitoring, caps
+- [x] [adv] Volatility swaps and the convexity adjustment (Brockhaus-Long)
+- [ ] [adv] Corridor variance; gamma swaps
 - [ ] [adv] VIX futures term structure, roll yield, VIX options
-- [ ] [core] Systematic strategies: delta-hedged short straddles, put writing, variance risk premium harvesting, tail hedging cost
+- [x] [core] Systematic strategies: delta-hedged short straddles, variance risk premium harvesting, tail hedging cost
+- [ ] [core] Put writing with historical option prices
 - [ ] [adv] Skew trades (risk reversals), term structure trades (calendars), earnings straddles
 - [ ] [expert] Dispersion: short index vol, long constituent vol
-- [ ] [core] Backtest hygiene: look-ahead bias, survivorship, costs and slippage, margin, drawdowns, deflated Sharpe ratio
+- [x] [core] Backtest hygiene: look-ahead bias, drawdowns, deflated Sharpe ratio, sensitivity to roll dates
+- [ ] [core] Backtest costs, slippage and margin
 - [ ] [adv] Strategy P&L attribution into gamma, vega and theta
 
 **Observe:** returns and tails of short-vol strategies including 2018 and 2020; cost of permanent tail hedging; variance swap vs ATM vol spread (convexity).
