@@ -9,7 +9,7 @@ Each module answers a concrete trading question with a measured result and the t
 | Part | Topic | Status |
 |---|---|---|
 | 17 | Engineering and validation | in progress |
-| 1 | Closed forms | in progress |
+| 1 | Closed forms | Black-Scholes-Merton, Black-76, Bachelier and 15 Greeks done ([doc](docs/01_black_family.md)) |
 
 ## Repository layout
 
