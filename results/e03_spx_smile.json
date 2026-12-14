@@ -1,0 +1,18 @@
+{
+  "forward": 7076.157848709349,
+  "otm_quotes": 268,
+  "invertible_bid_and_ask": 268,
+  "atm_forward_vol": 0.19641657894868736,
+  "vol_90pct_forward": 0.2582497252204912,
+  "vol_110pct_forward": 0.14578025282247764,
+  "skew_90_110_vol_pts": 11.246947239801358,
+  "strike_25d_put": 6560.4312210294465,
+  "strike_25d_call": 7506.138551890486,
+  "vol_25d_put": 0.24207972320806317,
+  "vol_25d_call": 0.16155023050934977,
+  "risk_reversal_25d_vol_pts": -8.05294926987134,
+  "butterfly_25d_vol_pts": 0.5398397910019115,
+  "median_bid_ask_width_vol_pts_within_10pct": 0.12685093195868996,
+  "yahoo_minus_ours_median_vol_pts_puts": -2.0520883860267554,
+  "yahoo_minus_ours_median_vol_pts_calls": 1.8891308729413316
+}
