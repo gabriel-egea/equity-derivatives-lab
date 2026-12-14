@@ -105,8 +105,8 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 
 ## Part 7. Volatility surface construction
 
-- [ ] [core] From raw chains to clean per-expiry smiles
-- [ ] [adv] SVI (raw, natural, jump-wings parameterizations)
+- [x] [core] From raw chains to clean per-expiry smiles
+- [x] [adv] SVI raw parameterization (natural and jump-wings still to do)
 - [ ] [adv] SSVI and eSSVI: arbitrage-free surfaces by construction (Gatheral-Jacquier conditions)
 - [ ] [adv] SABR (Hagan expansion, Obloj correction)
 - [ ] [adv] Polynomial-in-delta fits; vanna-volga construction
@@ -115,10 +115,10 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 - [ ] [adv] Arbitrage repair of a fitted surface
 - [ ] [core] Interpolation in total variance across maturities; event-weighted time
 - [ ] [adv] Wing extrapolation: Lee moment formula, Benaim-Friz tail asymptotics
-- [ ] [core] Risk-neutral density (Breeden-Litzenberger)
+- [x] [core] Risk-neutral density (Breeden-Litzenberger)
 - [ ] [adv] Risk-neutral moments: model-free implied variance, skewness and kurtosis (Bakshi-Kapadia-Madan)
 - [ ] [adv] Replicating the VIX calculation from an SPX chain
-- [ ] [core] Fit diagnostics: residuals in vol and in vega-scaled price, share of fitted vols inside the bid-ask
+- [x] [core] Fit diagnostics: residuals in vol and in vega-scaled price, share of fitted vols inside the bid-ask
 
 **Observe:** fit quality of each parameterization; arbitrages present in raw quotes; implied density vs lognormal; our VIX replica vs the published index.
 
