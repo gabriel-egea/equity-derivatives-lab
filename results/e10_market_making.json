@@ -1,0 +1,461 @@
+{
+  "avellaneda_stoikov": {
+    "inventory_strategy": {
+      "mean_pnl": 65.11369108035525,
+      "std_pnl": 6.500581182906982,
+      "mean_trades": 86.343,
+      "std_final_inventory": 2.8751226635276503
+    },
+    "symmetric_strategy": {
+      "mean_pnl": 68.73479983663633,
+      "std_pnl": 12.11628677849819,
+      "mean_trades": 81.276,
+      "std_final_inventory": 8.464048447174443
+    }
+  },
+  "informed_flow": {
+    "setup": "jump 1, 20% informed, noise traders accept a half-spread below an exponential(0.5) reservation",
+    "optimal_half_spread": 1.0,
+    "optimal_pnl_per_arrival": 0.10768,
+    "break_even_half_spread_min": 0.35,
+    "grid": [
+      {
+        "half_spread": 0.05,
+        "pnl_per_arrival": -0.154097,
+        "fill_rate": 0.92406,
+        "edge_per_trade": 0.05,
+        "markout_per_trade": -0.21676081639720365,
+        "informed_share_of_fills": 0.2175778629093349,
+        "closed_form": -0.1538065032785616
+      },
+      {
+        "half_spread": 0.1,
+        "pnl_per_arrival": -0.11394199999999997,
+        "fill_rate": 0.85488,
+        "edge_per_trade": 0.1,
+        "markout_per_trade": -0.23328420363091895,
+        "informed_share_of_fills": 0.23518505521242747,
+        "closed_form": -0.11450153975376147
+      },
+      {
+        "half_spread": 0.15,
+        "pnl_per_arrival": -0.08019875000000001,
+        "fill_rate": 0.793175,
+        "edge_per_trade": 0.15,
+        "markout_per_trade": -0.2511110410691209,
+        "informed_share_of_fills": 0.25348126201657895,
+        "closed_form": -0.08110181351819386
+      },
+      {
+        "half_spread": 0.2,
+        "pnl_per_arrival": -0.05191000000000002,
+        "fill_rate": 0.7372,
+        "edge_per_trade": 0.2,
+        "markout_per_trade": -0.2704150841020076,
+        "informed_share_of_fills": 0.27272788931090614,
+        "closed_form": -0.052748792634297714
+      },
+      {
+        "half_spread": 0.25,
+        "pnl_per_arrival": -0.02784375,
+        "fill_rate": 0.686325,
+        "edge_per_trade": 0.25,
+        "markout_per_trade": -0.29056933668451534,
+        "informed_share_of_fills": 0.2929443048118603,
+        "closed_form": -0.02869386805747333
+      },
+      {
+        "half_spread": 0.3,
+        "pnl_per_arrival": -0.007178499999999988,
+        "fill_rate": 0.640355,
+        "edge_per_trade": 0.3,
+        "markout_per_trade": -0.311210188098789,
+        "informed_share_of_fills": 0.31397427989162263,
+        "closed_form": -0.008285207337433653
+      },
+      {
+        "half_spread": 0.35,
+        "pnl_per_arrival": 0.009546750000000017,
+        "fill_rate": 0.598205,
+        "edge_per_trade": 0.35,
+        "markout_per_trade": -0.33404100600964554,
+        "informed_share_of_fills": 0.3360971573290093,
+        "closed_form": 0.009043885061594648
+      },
+      {
+        "half_spread": 0.4,
+        "pnl_per_arrival": 0.024441999999999988,
+        "fill_rate": 0.56028,
+        "edge_per_trade": 0.4,
+        "markout_per_trade": -0.3563753837367031,
+        "informed_share_of_fills": 0.35884736203326906,
+        "closed_form": 0.02378526851751092
+      },
+      {
+        "half_spread": 0.45,
+        "pnl_per_arrival": 0.03726849999999998,
+        "fill_rate": 0.52633,
+        "edge_per_trade": 0.45,
+        "markout_per_trade": -0.3791917618224308,
+        "informed_share_of_fills": 0.3819941861569738,
+        "closed_form": 0.03636507750661566
+      },
+      {
+        "half_spread": 0.5,
+        "pnl_per_arrival": 0.0477775,
+        "fill_rate": 0.495585,
+        "edge_per_trade": 0.5,
+        "markout_per_trade": -0.40359373265938236,
+        "informed_share_of_fills": 0.4056922626794596,
+        "closed_form": 0.047151776468576934
+      },
+      {
+        "half_spread": 0.55,
+        "pnl_per_arrival": 0.05706450000000002,
+        "fill_rate": 0.46759,
+        "edge_per_trade": 0.55,
+        "markout_per_trade": -0.427960392651682,
+        "informed_share_of_fills": 0.42998139395624374,
+        "closed_form": 0.05646327682715502
+      },
+      {
+        "half_spread": 0.6,
+        "pnl_per_arrival": 0.06499800000000001,
+        "fill_rate": 0.442255,
+        "edge_per_trade": 0.6,
+        "markout_per_trade": -0.4530304914585477,
+        "informed_share_of_fills": 0.454613288713525,
+        "closed_form": 0.06457322171785701
+      },
+      {
+        "half_spread": 0.65,
+        "pnl_per_arrival": 0.0720825,
+        "fill_rate": 0.41965,
+        "edge_per_trade": 0.65,
+        "markout_per_trade": -0.478231859883236,
+        "informed_share_of_fills": 0.47910163231264147,
+        "closed_form": 0.07171653237768656
+      },
+      {
+        "half_spread": 0.7,
+        "pnl_per_arrival": 0.07851349999999999,
+        "fill_rate": 0.398955,
+        "edge_per_trade": 0.7,
+        "markout_per_trade": -0.5032021155268138,
+        "informed_share_of_fills": 0.503954080034089,
+        "closed_form": 0.07809429980729961
+      },
+      {
+        "half_spread": 0.75,
+        "pnl_per_arrival": 0.08382375,
+        "fill_rate": 0.379785,
+        "edge_per_trade": 0.75,
+        "markout_per_trade": -0.529286306726174,
+        "informed_share_of_fills": 0.5293916294745712,
+        "closed_form": 0.0838780960890579
+      },
+      {
+        "half_spread": 0.8,
+        "pnl_per_arrival": 0.08862600000000001,
+        "fill_rate": 0.36237,
+        "edge_per_trade": 0.8,
+        "markout_per_trade": -0.555426773739548,
+        "informed_share_of_fills": 0.5548334575157988,
+        "closed_form": 0.08921377151657946
+      },
+      {
+        "half_spread": 0.85,
+        "pnl_per_arrival": 0.09331,
+        "fill_rate": 0.3468,
+        "edge_per_trade": 0.85,
+        "markout_per_trade": -0.5809400230680507,
+        "informed_share_of_fills": 0.5797433679354095,
+        "closed_form": 0.09422479635585956
+      },
+      {
+        "half_spread": 0.9,
+        "pnl_per_arrival": 0.09809149999999998,
+        "fill_rate": 0.333285,
+        "edge_per_trade": 0.9,
+        "markout_per_trade": -0.6056828240094814,
+        "informed_share_of_fills": 0.6032524716083832,
+        "closed_form": 0.0990151995195423
+      },
+      {
+        "half_spread": 0.95,
+        "pnl_per_arrival": 0.10295124999999998,
+        "fill_rate": 0.320775,
+        "edge_per_trade": 0.95,
+        "markout_per_trade": -0.6290546333099525,
+        "informed_share_of_fills": 0.6267788948640013,
+        "closed_form": 0.10367215060920264
+      },
+      {
+        "half_spread": 1.0,
+        "pnl_per_arrival": 0.10768,
+        "fill_rate": 0.108165,
+        "edge_per_trade": 1.0,
+        "markout_per_trade": -0.004483890352701891,
+        "informed_share_of_fills": 0.0,
+        "closed_form": 0.10826822658929017
+      },
+      {
+        "half_spread": 1.05,
+        "pnl_per_arrival": 0.10253074999999998,
+        "fill_rate": 0.097815,
+        "edge_per_trade": 1.05,
+        "markout_per_trade": -0.0017890916526095179,
+        "informed_share_of_fills": 0.0,
+        "closed_form": 0.10286339973250481
+      },
+      {
+        "half_spread": 1.1,
+        "pnl_per_arrival": 0.09717799999999999,
+        "fill_rate": 0.08838,
+        "edge_per_trade": 1.1,
+        "markout_per_trade": -0.00045259108395564606,
+        "informed_share_of_fills": 0.0,
+        "closed_form": 0.09750677935885382
+      },
+      {
+        "half_spread": 1.15,
+        "pnl_per_arrival": 0.09209499999999998,
+        "fill_rate": 0.0801,
+        "edge_per_trade": 1.15,
+        "markout_per_trade": -0.00024968789013732833,
+        "informed_share_of_fills": 0.0,
+        "closed_form": 0.09223813622497945
+      },
+      {
+        "half_spread": 1.2,
+        "pnl_per_arrival": 0.086747,
+        "fill_rate": 0.072585,
+        "edge_per_trade": 1.2,
+        "markout_per_trade": -0.004890817662051388,
+        "informed_share_of_fills": 0.0,
+        "closed_form": 0.08708923515783601
+      },
+      {
+        "half_spread": 1.25,
+        "pnl_per_arrival": 0.08214,
+        "fill_rate": 0.06596,
+        "edge_per_trade": 1.25,
+        "markout_per_trade": -0.00469981807155852,
+        "informed_share_of_fills": 0.0,
+        "closed_form": 0.08208499862389881
+      },
+      {
+        "half_spread": 1.3,
+        "pnl_per_arrival": 0.07737899999999999,
+        "fill_rate": 0.05973,
+        "edge_per_trade": 1.3,
+        "markout_per_trade": -0.0045203415369161224,
+        "informed_share_of_fills": 0.0,
+        "closed_form": 0.07724452134290724
+      },
+      {
+        "half_spread": 1.35,
+        "pnl_per_arrival": 0.0726745,
+        "fill_rate": 0.05407,
+        "edge_per_trade": 1.35,
+        "markout_per_trade": -0.005918254115036064,
+        "informed_share_of_fills": 0.0,
+        "closed_form": 0.07258195375892974
+      },
+      {
+        "half_spread": 1.4,
+        "pnl_per_arrival": 0.068066,
+        "fill_rate": 0.04884,
+        "edge_per_trade": 1.4,
+        "markout_per_trade": -0.006347256347256347,
+        "informed_share_of_fills": 0.0,
+        "closed_form": 0.06810727014024413
+      },
+      {
+        "half_spread": 1.45,
+        "pnl_per_arrival": 0.06341275,
+        "fill_rate": 0.044095,
+        "edge_per_trade": 1.45,
+        "markout_per_trade": -0.011906111804059417,
+        "informed_share_of_fills": 0.0,
+        "closed_form": 0.06382693526543239
+      },
+      {
+        "half_spread": 1.5,
+        "pnl_per_arrival": 0.05893,
+        "fill_rate": 0.03972,
+        "edge_per_trade": 1.5,
+        "markout_per_trade": -0.01636455186304129,
+        "informed_share_of_fills": 0.0,
+        "closed_form": 0.05974448204143674
+      }
+    ]
+  },
+  "glosten_milgrom": {
+    "trades_to_spread_below_1": 18,
+    "first_quotes": [
+      [
+        97.0,
+        103.0,
+        0.5
+      ],
+      [
+        100.0,
+        105.5,
+        0.65
+      ],
+      [
+        103.0,
+        107.3,
+        0.78
+      ],
+      [
+        100.0,
+        105.5,
+        0.65
+      ],
+      [
+        103.0,
+        107.3,
+        0.78
+      ]
+    ],
+    "after_20": [
+      109.74,
+      109.92,
+      0.99
+    ]
+  },
+  "pin_risk_100_contracts_7000_strike": [
+    {
+      "close_above_strike_pct": 0.0,
+      "pnl_std_points": 5657.492133136617,
+      "pnl_1pct_quantile": -19153.319922093146,
+      "mean_contracts_assigned": 50.03337
+    },
+    {
+      "close_above_strike_pct": 0.2,
+      "pnl_std_points": 4283.046673965967,
+      "pnl_1pct_quantile": -15716.412840011242,
+      "mean_contracts_assigned": 67.58718
+    },
+    {
+      "close_above_strike_pct": 0.5,
+      "pnl_std_points": 2415.3657149808428,
+      "pnl_1pct_quantile": -10086.767614966337,
+      "mean_contracts_assigned": 87.26589
+    },
+    {
+      "close_above_strike_pct": 1.0,
+      "pnl_std_points": 584.995567218083,
+      "pnl_1pct_quantile": -788.5860475277111,
+      "mean_contracts_assigned": 98.804
+    },
+    {
+      "close_above_strike_pct": 2.0,
+      "pnl_std_points": 5.064390680614628,
+      "pnl_1pct_quantile": 0.0,
+      "mean_contracts_assigned": 99.9992
+    }
+  ],
+  "spx_box_spread_rates": {
+    "expiry_years": 0.2602739726027397,
+    "strikes_with_clean_quotes": 102,
+    "strikes_consistent_with_parity": 87,
+    "strike_pairs_at_least_1000_wide": 1130,
+    "best_lending_rate": 0.04791131059503857,
+    "best_lending_box": [
+      5475.0,
+      7920.0
+    ],
+    "best_borrowing_rate": 0.053502613856395875,
+    "best_borrowing_box": [
+      5450.0,
+      7670.0
+    ],
+    "median_lending_rate": 0.03296378021371624,
+    "median_borrowing_rate": 0.0648242415999688,
+    "sofr": 0.0391,
+    "arbitrage_free": true
+  },
+  "option_market_maker_spx_2004_2026": {
+    "no inventory skew": {
+      "days": 5773,
+      "total_pnl_usd_m": 70.64188841631858,
+      "edge_usd_m": 47.906398013916665,
+      "inventory_pnl_usd_m": 22.735490402401904,
+      "daily_std_usd": 53815.59364610145,
+      "sharpe_annual": 3.6095484689968473,
+      "mean_vega_inventory_usd_per_vol_pt": -5778.093528816416,
+      "std_vega_inventory": 22911.499627112844,
+      "trades_per_day": 7.305560367226745,
+      "worst_days": [
+        {
+          "date": 20250403,
+          "pnl_usd": -1398415.2433915127
+        },
+        {
+          "date": 20200313,
+          "pnl_usd": -967891.7283776267
+        },
+        {
+          "date": 20200306,
+          "pnl_usd": -798488.8568575525
+        }
+      ],
+      "max_drawdown_usd_m": 3.7285119529908637
+    },
+    "skew 0.5 vol pt per 10k vega": {
+      "days": 5773,
+      "total_pnl_usd_m": 67.99437989809977,
+      "edge_usd_m": 47.950226626197356,
+      "inventory_pnl_usd_m": 20.044153271902406,
+      "daily_std_usd": 47925.40522838258,
+      "sharpe_annual": 3.901269357705774,
+      "mean_vega_inventory_usd_per_vol_pt": -4719.962660001516,
+      "std_vega_inventory": 19744.79227846237,
+      "trades_per_day": 7.311276632600035,
+      "worst_days": [
+        {
+          "date": 20250403,
+          "pnl_usd": -1358960.7103195372
+        },
+        {
+          "date": 20180202,
+          "pnl_usd": -769516.9636429916
+        },
+        {
+          "date": 20200313,
+          "pnl_usd": -638961.3414593508
+        }
+      ],
+      "max_drawdown_usd_m": 2.8566780950134247
+    },
+    "skew 1 vol pt per 10k vega": {
+      "days": 5773,
+      "total_pnl_usd_m": 66.35795405368557,
+      "edge_usd_m": 47.960982520065215,
+      "inventory_pnl_usd_m": 18.39697153362035,
+      "daily_std_usd": 43171.79991514941,
+      "sharpe_annual": 4.226603853840455,
+      "mean_vega_inventory_usd_per_vol_pt": -3905.592140240284,
+      "std_vega_inventory": 17512.280162839405,
+      "trades_per_day": 7.317339338298978,
+      "worst_days": [
+        {
+          "date": 20250403,
+          "pnl_usd": -1226340.7162523293
+        },
+        {
+          "date": 20180202,
+          "pnl_usd": -772653.5045911137
+        },
+        {
+          "date": 20200306,
+          "pnl_usd": -608302.2726745254
+        }
+      ],
+      "max_drawdown_usd_m": 2.516525233497832
+    }
+  }
+}

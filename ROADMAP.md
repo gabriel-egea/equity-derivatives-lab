@@ -195,16 +195,19 @@ This is where views are formed: is volatility rich or cheap, is skew too steep, 
 
 ## Part 12. Market making and microstructure
 
-- [ ] [core] Theoretical value from the surface; edge vs mid
-- [ ] [adv] Quote width as a function of vega, vol of vol, liquidity and adverse selection risk
-- [ ] [adv] Inventory-aware quoting: Avellaneda-Stoikov, Guéant-Lehalle-Fernandez-Tapia, extended to vega inventory
-- [ ] [adv] Order flow simulation with informed and noise traders; fill probabilities
-- [ ] [adv] Adverse selection measurement with markouts
-- [ ] [core] Order book basics: tick size, queue priority, microprice, order imbalance
-- [ ] [adv] Auto-hedging rules and delta thresholds
-- [ ] [core] Market maker P&L decomposition: spread capture, inventory P&L, hedging cost
-- [ ] [core] Parity trades: conversions, reversals, box spreads; early exercise of American calls before a dividend
-- [ ] [core] Expiry management: pin risk, assignment risk
+- [x] [core] Theoretical value from the surface; edge vs mid
+- [x] [adv] Quote width as a function of vega and adverse selection risk
+- [ ] [adv] Quote width as a function of vol of vol and liquidity
+- [x] [adv] Inventory-aware quoting: Avellaneda-Stoikov, Guéant-Lehalle-Fernandez-Tapia, extended to vega inventory
+- [x] [adv] Order flow simulation with informed and noise traders; fill probabilities
+- [x] [adv] Adverse selection measurement with markouts
+- [x] [core] Order book basics: microprice, order imbalance
+- [ ] [core] Order book basics: tick size, queue priority
+- [x] [adv] Auto-hedging rules and delta thresholds
+- [x] [core] Market maker P&L decomposition: spread capture, inventory P&L, hedging cost
+- [x] [core] Parity trades: box spreads; early exercise of American calls before a dividend
+- [ ] [core] Parity trades: conversions and reversals against synchronous futures
+- [x] [core] Expiry management: pin risk, assignment risk
 - [ ] [adv] ETF and index arbitrage basics
 
 **Observe:** edge captured vs quote width; P&L lost to informed flow; impact of inventory skewing on risk and profit; pin risk P&L distribution at expiry.
