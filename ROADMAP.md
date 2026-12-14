@@ -45,13 +45,13 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 
 ## Part 2. Lattice methods
 
-- [ ] [core] CRR binomial, European and American
-- [ ] [adv] Jarrow-Rudd, Tian, Leisen-Reimer (no oscillation, order 2)
-- [ ] [adv] Trinomial trees (Boyle, Kamrad-Ritchken)
-- [ ] [adv] Convergence acceleration: Richardson extrapolation, Black-Scholes at the penultimate step (BBS)
+- [x] [core] CRR binomial, European and American
+- [x] [adv] Jarrow-Rudd, Tian, Leisen-Reimer (no oscillation, order 2)
+- [x] [adv] Trinomial trees (Boyle, Kamrad-Ritchken)
+- [x] [adv] Convergence acceleration: Richardson extrapolation, Black-Scholes at the penultimate step (BBS)
 - [ ] [adv] Discrete cash dividends in trees (non-recombining fix)
 - [ ] [expert] Implied trees (Derman-Kani), adaptive mesh near the strike (Figlewski-Gao)
-- [ ] [core] Greeks from the tree nodes
+- [x] [core] Greeks from the tree nodes
 
 **Observe:** convergence order of each tree; oscillation with N; early exercise boundary of an American put; dividend-driven early exercise of an American call.
 
