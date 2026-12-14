@@ -1,0 +1,34 @@
+# equity-derivatives-lab
+
+A toolkit that rebuilds, module by module, what an equity derivatives trader works with every day: market conventions and implied forwards, pricing methods cross-validated against each other, implied volatility and arbitrage-free surfaces, volatility analytics, smile models, book risk and P&L explain, hedging, market making, volatility strategies, exotics and structured products.
+
+Each module answers a concrete trading question with a measured result and the test that proves it. The full plan, with progress checkboxes, is in [ROADMAP.md](ROADMAP.md).
+
+## Status
+
+| Part | Topic | Status |
+|---|---|---|
+| 17 | Engineering and validation | in progress |
+| 1 | Closed forms | in progress |
+
+## Repository layout
+
+```
+src/edlab/      the library
+tests/          automated tests: identities, cross-method agreement, convergence, Greeks
+docs/           one page per module: question, method, result, what a trader takes away
+experiments/    one script per number or figure quoted in the docs
+results/        generated tables and figures
+```
+
+## Running
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
+pytest
+```
+
+## Author
+
+Gabriel Egea, CY Tech (applied mathematics and AI).
