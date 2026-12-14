@@ -51,6 +51,8 @@ Five parameters: a sets the level, b the angle between the wings, ρ the asymmet
 
 The data are not the problem: each quote deviates from the interpolation between its two neighbours by less than 0.1 vol point. Five parameters cannot follow the far left wing of a three-month SPX smile and its core at the same time. The 80% to 110% fit is a warning: inside the data it is excellent, but it creates a butterfly arbitrage just outside, which a desk using it for extrapolation would quote to the market. This is why desks use extensions (SVI jump-wings, SSVI across maturities) or constrained splines, and always check arbitrage on the whole strike axis, not only where quotes exist.
 
+**Correction (doc 12).** The arbitrage check above used log-moneyness from −1.2 to 0.5, that is up to 1.65 times the forward. Checked on a wider axis, the 50% to 130% fit has Durrleman g < 0 between 2.0 and 4.5 times the forward, and its call prices increase with strike above 125% of the forward. The downside probabilities below use the density at low strikes only and are unaffected; the right wing of this fit must not be used for extrapolation.
+
 The first version of the fitter solved the three linear parameters exactly and optimized the other two. It degenerated: the optimizer pushed m outside the data and σ to 1e−5, turning the smile into a straight line with b = 433 million. Bounding every parameter and fitting all five together fixed it.
 
 ### Finding 2: the market prices crashes far above a lognormal

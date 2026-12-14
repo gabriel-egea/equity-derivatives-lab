@@ -1,0 +1,275 @@
+{
+  "convergence_spx_atm_call": {
+    "spot": 6987.58398200948,
+    "strike": 7075,
+    "vol": 0.1948497212555887,
+    "exact": 277.54537981646604,
+    "rows": [
+      {
+        "n": 25,
+        "cn_rannacher_error": -1.471026024736716,
+        "cn_rannacher_ms": 3.7827579999429872,
+        "cn_plain_error": -1.4175146943996424,
+        "cn_plain_ms": 2.810903999943548,
+        "implicit_error": -2.7634196769544133,
+        "implicit_ms": 2.6692340002227866,
+        "lr_tree_error": -0.021404838598755305,
+        "lr_tree_ms": 0.1827810001486796
+      },
+      {
+        "n": 50,
+        "cn_rannacher_error": -0.7346144638105443,
+        "cn_rannacher_ms": 5.535293999855639,
+        "cn_plain_error": -0.721126210065961,
+        "cn_plain_ms": 4.967785000189906,
+        "implicit_error": -1.3977585515401074,
+        "implicit_ms": 4.963383999893267,
+        "lr_tree_error": -0.005300654120901527,
+        "lr_tree_ms": 0.3459120002844429
+      },
+      {
+        "n": 100,
+        "cn_rannacher_error": -0.12654674586514147,
+        "cn_rannacher_ms": 9.315460000379971,
+        "cn_plain_error": -0.12318416235569885,
+        "cn_plain_ms": 9.111826000207657,
+        "implicit_error": -0.4599992229121881,
+        "implicit_ms": 9.158536000086315,
+        "lr_tree_error": -0.0013715935887717023,
+        "lr_tree_ms": 0.6272739997257304
+      },
+      {
+        "n": 200,
+        "cn_rannacher_error": -0.02265953634514517,
+        "cn_rannacher_ms": 20.7336819999,
+        "cn_plain_error": -0.021819018659869016,
+        "cn_plain_ms": 20.05892200031667,
+        "implicit_error": -0.19006304933782303,
+        "implicit_ms": 19.915685999876587,
+        "lr_tree_error": -0.00034895247341637514,
+        "lr_tree_ms": 1.1640019997685158
+      },
+      {
+        "n": 400,
+        "cn_rannacher_error": -0.013197765753432122,
+        "cn_rannacher_ms": 43.95917600004395,
+        "cn_plain_error": -0.012987605450575757,
+        "cn_plain_ms": 38.02093599961154,
+        "implicit_error": -0.09708706312648019,
+        "implicit_ms": 30.17546199998833,
+        "lr_tree_error": -8.801164216265533e-05,
+        "lr_tree_ms": 1.3999799998600793
+      },
+      {
+        "n": 800,
+        "cn_rannacher_error": -0.0026056201527921985,
+        "cn_rannacher_ms": 81.67540099975668,
+        "cn_plain_error": -0.002553082927079231,
+        "cn_plain_ms": 128.12635600039357,
+        "implicit_error": -0.04459171904630921,
+        "implicit_ms": 100.14376900016941,
+        "lr_tree_error": -2.2101567139998224e-05,
+        "lr_tree_ms": 3.0565510000997165
+      }
+    ]
+  },
+  "american_spy_puts": {
+    "spot": 702.6422311588989,
+    "rate": 0.0391,
+    "dividend_yield": 0.012,
+    "rows": [
+      {
+        "strike": 562,
+        "moneyness": 0.8,
+        "vol": 0.33389357179413665,
+        "american": 4.333942822368325,
+        "european": 4.313738355058682,
+        "early_exercise_premium": 0.020204467309643093,
+        "premium_pct_of_european": 0.46837489079395594,
+        "exercise_boundary_today": 410.28315184246935
+      },
+      {
+        "strike": 632,
+        "moneyness": 0.9,
+        "vol": 0.263662885955533,
+        "american": 10.029515620557351,
+        "european": 9.953229224398381,
+        "early_exercise_premium": 0.07628639615897015,
+        "premium_pct_of_european": 0.766448701613031,
+        "exercise_boundary_today": 498.67087010975695
+      },
+      {
+        "strike": 668,
+        "moneyness": 0.95,
+        "vol": 0.22954416564189897,
+        "american": 16.116870520407566,
+        "european": 15.948498311812216,
+        "early_exercise_premium": 0.16837220859535051,
+        "premium_pct_of_european": 1.0557245284381793,
+        "exercise_boundary_today": 545.9629362611421
+      },
+      {
+        "strike": 703,
+        "moneyness": 1.0,
+        "vol": 0.198602418930123,
+        "american": 26.382352213820873,
+        "european": 25.98296051127124,
+        "early_exercise_premium": 0.3993917025496323,
+        "premium_pct_of_european": 1.5371293135606265,
+        "exercise_boundary_today": 593.6676301951122
+      },
+      {
+        "strike": 738,
+        "moneyness": 1.05,
+        "vol": 0.171343193354262,
+        "american": 43.84432920602939,
+        "european": 42.810070793045924,
+        "early_exercise_premium": 1.034258412983469,
+        "premium_pct_of_european": 2.4159231550522784,
+        "exercise_boundary_today": 641.4895967276052
+      },
+      {
+        "strike": 773,
+        "moneyness": 1.1,
+        "vol": 0.1503342966764564,
+        "american": 70.93790748048127,
+        "european": 68.19135290674753,
+        "early_exercise_premium": 2.7465545737337465,
+        "premium_pct_of_european": 4.027716794957407,
+        "exercise_boundary_today": 686.2838505008305
+      },
+      {
+        "strike": 843,
+        "moneyness": 1.2,
+        "vol": 0.14178426477111822,
+        "american": 140.35776884110112,
+        "european": 134.15487979368666,
+        "early_exercise_premium": 6.202889047414459,
+        "premium_pct_of_european": 4.623677541177572,
+        "exercise_boundary_today": 754.3181522954377
+      }
+    ]
+  },
+  "american_call_discrete_dividend": {
+    "ex_div_5_days_before_expiry": {
+      "american": 184.60767101178908,
+      "european": 182.89584605538158,
+      "premium": 1.7118249564074972,
+      "rule_D_gt_K(1-e^-r tau)": true,
+      "interest_on_strike": 0.26773651073913607
+    },
+    "ex_div_21_days_before_expiry": {
+      "american": 183.74903529553407,
+      "european": 182.8923108560459,
+      "premium": 0.8567244394881754,
+      "rule_D_gt_K(1-e^-r tau)": true,
+      "interest_on_strike": 1.1235303059999313
+    },
+    "ex_div_42_days_before_expiry": {
+      "american": 182.88771021591143,
+      "european": 182.88771021591143,
+      "premium": 0.0,
+      "rule_D_gt_K(1-e^-r tau)": false,
+      "interest_on_strike": 2.244535971302808
+    }
+  },
+  "dupire_forward_pde_spx_march": {
+    "solve_seconds": 0.06900729200015121,
+    "rows": [
+      {
+        "strike_over_forward": 0.7,
+        "svi_vol": 0.4041523722980026,
+        "dupire_pde_vol": 0.404155882238975,
+        "error_vol_pts": 0.00035099409723682307
+      },
+      {
+        "strike_over_forward": 0.75,
+        "svi_vol": 0.36648143059516447,
+        "dupire_pde_vol": 0.3664818539589573,
+        "error_vol_pts": 4.233637928563461e-05
+      },
+      {
+        "strike_over_forward": 0.8,
+        "svi_vol": 0.3296810914395419,
+        "dupire_pde_vol": 0.32968261935988763,
+        "error_vol_pts": 0.00015279203457452262
+      },
+      {
+        "strike_over_forward": 0.85,
+        "svi_vol": 0.29378060662776234,
+        "dupire_pde_vol": 0.29378007848142673,
+        "error_vol_pts": -5.2814633560993585e-05
+      },
+      {
+        "strike_over_forward": 0.9000000000000002,
+        "svi_vol": 0.2589623943485256,
+        "dupire_pde_vol": 0.2589621825671273,
+        "error_vol_pts": -2.117813983071315e-05
+      },
+      {
+        "strike_over_forward": 0.9500000000000002,
+        "svi_vol": 0.22566147564272718,
+        "dupire_pde_vol": 0.22566163267709352,
+        "error_vol_pts": 1.5703436634373347e-05
+      },
+      {
+        "strike_over_forward": 1.0000000000000002,
+        "svi_vol": 0.19475398487511314,
+        "dupire_pde_vol": 0.19475431023926407,
+        "error_vol_pts": 3.253641509270988e-05
+      },
+      {
+        "strike_over_forward": 1.0500000000000003,
+        "svi_vol": 0.16788526376576163,
+        "dupire_pde_vol": 0.16788521868489342,
+        "error_vol_pts": -4.508086820509405e-06
+      },
+      {
+        "strike_over_forward": 1.1000000000000003,
+        "svi_vol": 0.14788842166289382,
+        "dupire_pde_vol": 0.14789548201831415,
+        "error_vol_pts": 0.0007060355420335229
+      },
+      {
+        "strike_over_forward": 1.1500000000000004,
+        "svi_vol": 0.13872511661693024,
+        "dupire_pde_vol": 0.1387080627638055,
+        "error_vol_pts": -0.0017053853124726626
+      },
+      {
+        "strike_over_forward": 1.2000000000000006,
+        "svi_vol": 0.14371933377930682,
+        "dupire_pde_vol": 0.1427922970415972,
+        "error_vol_pts": -0.09270367377096078
+      },
+      {
+        "strike_over_forward": 1.2500000000000004,
+        "svi_vol": 0.16295016284516955,
+        "dupire_pde_vol": 0.1549086293754766,
+        "error_vol_pts": -0.8041533469692969
+      },
+      {
+        "strike_over_forward": 1.3000000000000005,
+        "svi_vol": 0.19364968724980283,
+        "dupire_pde_vol": 0.16716708078735493,
+        "error_vol_pts": -2.6482606462447906
+      }
+    ],
+    "max_abs_error_vol_pts": 2.6482606462447906,
+    "local_vol_at_half_maturity": {
+      "0.70": 0.7802,
+      "0.75": 0.6603,
+      "0.80": 0.5442,
+      "0.85": 0.435,
+      "0.90": 0.3363,
+      "0.95": 0.2519,
+      "1.00": 0.185,
+      "1.05": 0.1387,
+      "1.10": 0.1164,
+      "1.15": 0.1288,
+      "1.20": 0.2151,
+      "1.25": 0.4072,
+      "1.30": 0.3985
+    }
+  }
+}
