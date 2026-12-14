@@ -127,11 +127,12 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 
 This is where views are formed: is volatility rich or cheap, is skew too steep, is an event mispriced.
 
-- [ ] [core] Realized volatility estimators: close-to-close, Parkinson, Garman-Klass, Rogers-Satchell, Yang-Zhang; efficiency and bias
+- [x] [core] Realized volatility estimators: close-to-close, Parkinson, Garman-Klass, Rogers-Satchell, Yang-Zhang; efficiency and bias
 - [ ] [adv] Intraday realized variance, bipower variation (jump detection), realized kernels (microstructure noise)
-- [ ] [adv] Volatility forecasting: EWMA, GARCH(1,1), GJR-GARCH, EGARCH, HAR-RV; implied vol as a forecast (Mincer-Zarnowitz regressions)
-- [ ] [core] Volatility cones, IV rank and IV percentile
-- [ ] [core] Variance risk premium: implied vs subsequently realized, by maturity, conditional on regime, tail behaviour
+- [x] [adv] Volatility forecasting: EWMA, GARCH(1,1), HAR-RV; implied vol as a forecast (Mincer-Zarnowitz regressions)
+- [ ] [adv] GJR-GARCH and EGARCH (leverage effect in the variance equation)
+- [x] [core] Volatility cones, IV rank and IV percentile
+- [x] [core] Variance risk premium: implied vs subsequently realized, by maturity, conditional on regime, tail behaviour
 - [ ] [core] Skew metrics: 25-delta and 10-delta risk reversals and butterflies, skew slope, skew term structure and its 1/√T scaling, CBOE SKEW index
 - [ ] [adv] Implied vs realized skewness; spot-vol correlation and vol beta (leverage effect)
 - [ ] [core] Term structure: contango vs backwardation, inversion in sell-offs
