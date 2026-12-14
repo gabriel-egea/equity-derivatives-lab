@@ -18,7 +18,7 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 - [ ] [core] Discount curves: OIS bootstrapping (SOFR, €STR), discount factor interpolation
 - [ ] [core] Dividends: discrete cash vs proportional vs continuous yield, ex-dates, dividend forecasts
 - [ ] [adv] Implied forward from put-call parity across strikes, implied dividends, implied borrow rate
-- [ ] [adv] Box spreads and the implied financing rate; conversions and reversals
+- [x] [adv] Box spreads and the implied financing rate; conversions and reversals
 - [ ] [adv] Hard-to-borrow names: how borrow cost distorts put-call parity and American early exercise
 - [ ] [core] Data pipeline: option chain ingestion, cleaning (zero bids, crossed or stale quotes, outliers), mid vs microprice, storage in Parquet
 - [ ] [core] Daily snapshot collector to build our own history of option chains
