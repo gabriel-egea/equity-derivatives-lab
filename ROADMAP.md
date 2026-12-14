@@ -17,7 +17,7 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 - [ ] [adv] Volatility time vs calendar time: weighting weekends, holidays and event days in the variance clock
 - [ ] [core] Discount curves: OIS bootstrapping (SOFR, €STR), discount factor interpolation
 - [ ] [core] Dividends: discrete cash vs proportional vs continuous yield, ex-dates, dividend forecasts
-- [ ] [adv] Implied forward from put-call parity across strikes, implied dividends, implied borrow rate
+- [x] [adv] Implied forward from put-call parity across strikes, implied dividends (spot-free, from two expiries), implied borrow rate
 - [x] [adv] Box spreads and the implied financing rate; conversions and reversals
 - [ ] [adv] Hard-to-borrow names: how borrow cost distorts put-call parity and American early exercise
 - [ ] [core] Data pipeline: option chain ingestion, cleaning (zero bids, crossed or stale quotes, outliers), mid vs microprice, storage in Parquet
@@ -112,11 +112,12 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 
 - [x] [core] From raw chains to clean per-expiry smiles
 - [x] [adv] SVI raw parameterization (natural and jump-wings still to do)
-- [ ] [adv] SSVI and eSSVI: arbitrage-free surfaces by construction (Gatheral-Jacquier conditions)
+- [x] [adv] SSVI: arbitrage-free surface by construction (Gatheral-Jacquier conditions)
+- [ ] [adv] eSSVI (ρ depending on θ)
 - [ ] [adv] SABR (Hagan expansion, Obloj correction)
 - [ ] [adv] Polynomial-in-delta fits; vanna-volga construction
 - [ ] [expert] Arbitrage-free smoothing of call prices by quadratic programming (Fengler)
-- [ ] [core] Static arbitrage checks: calendar (total variance increasing in maturity), butterfly (Durrleman condition), vertical spreads
+- [x] [core] Static arbitrage checks: calendar (total variance increasing in maturity), butterfly (Durrleman condition), vertical spreads
 - [ ] [adv] Arbitrage repair of a fitted surface
 - [ ] [core] Interpolation in total variance across maturities; event-weighted time
 - [ ] [adv] Wing extrapolation: Lee moment formula, Benaim-Friz tail asymptotics
@@ -154,14 +155,16 @@ This is where views are formed: is volatility rich or cheap, is skew too steep, 
 
 - [ ] [adv] Dupire local volatility from an arbitrage-free SVI surface; pricing under local vol by PDE and Monte Carlo
 - [ ] [expert] Andreasen-Huge local vol calibration
-- [ ] [adv] Heston: calibration with COS, parameter stability over time, Feller condition
+- [x] [adv] Heston: calibration with COS across expiries, Feller condition
+- [ ] [adv] Heston: parameter stability over time (needs a chain history)
 - [x] [adv] Bates and SVJ (stochastic vol with jumps), single-expiry calibration
 - [ ] [adv] SABR dynamics vs SABR as a smile formula; normal SABR
 - [x] [adv] Merton jump diffusion; Variance Gamma, NIG, CGMY
 - [ ] [adv] Kou double-exponential jumps
 - [ ] [expert] Bergomi forward variance models
 - [ ] [expert] Local-stochastic volatility with leverage function (particle method of Guyon and Henry-Labordère)
-- [ ] [expert] Rough volatility (rough Bergomi, hybrid scheme): the ATM skew power law
+- [x] [expert] The ATM skew power law measured on the SPX (T^-0.42)
+- [ ] [expert] Rough volatility (rough Bergomi, hybrid scheme)
 - [ ] [adv] Forward smile under each model
 
 **Observe:** each model calibrated to the same vanillas; dispersion of exotic prices across models (model risk); forward smile flattening under local vol; short-maturity skew under diffusions vs jumps vs rough vol.
