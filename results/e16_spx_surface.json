@@ -1,0 +1,248 @@
+{
+  "term_structure": [
+    {
+      "expiry": "15 Jan 2027",
+      "years": 0.08767123287671233,
+      "forward": 7036.981171173907,
+      "implied_rate": 0.04555687439977423,
+      "pairs_used": 130,
+      "quotes": 210,
+      "atm_vol": 0.20299217946620207,
+      "median_bid_ask_vol_pts": 0.21711086278174835
+    },
+    {
+      "expiry": "19 Mar 2027",
+      "years": 0.2602739726027397,
+      "forward": 7076.068865184298,
+      "implied_rate": 0.04783778261090547,
+      "pairs_used": 77,
+      "quotes": 190,
+      "atm_vol": 0.19641062585635277,
+      "median_bid_ask_vol_pts": 0.1420619458963518
+    },
+    {
+      "expiry": "17 Jun 2027",
+      "years": 0.5068493150684932,
+      "forward": 7151.202293429896,
+      "implied_rate": 0.05029965234098079,
+      "pairs_used": 128,
+      "quotes": 188,
+      "atm_vol": 0.198162934188158,
+      "median_bid_ask_vol_pts": 0.10296024377284135
+    },
+    {
+      "expiry": "17 Dec 2027",
+      "years": 1.0082191780821919,
+      "forward": 7298.170495046037,
+      "implied_rate": 0.05115604804781231,
+      "pairs_used": 121,
+      "quotes": 152,
+      "atm_vol": 0.19652095995952004,
+      "median_bid_ask_vol_pts": 0.0773096779466409
+    }
+  ],
+  "spot_free_forward_carry": [
+    {
+      "from": "15 Jan 2027",
+      "to": "19 Mar 2027",
+      "forward_rate": 0.04899633916259099,
+      "carry": 0.03209242904768477,
+      "dividend_yield": 0.016903910114906218
+    },
+    {
+      "from": "19 Mar 2027",
+      "to": "17 Jun 2027",
+      "forward_rate": 0.05289829261161608,
+      "carry": 0.04283472516708055,
+      "dividend_yield": 0.010063567444535529
+    },
+    {
+      "from": "17 Jun 2027",
+      "to": "17 Dec 2027",
+      "forward_rate": 0.0520218032705656,
+      "carry": 0.04057524321128788,
+      "dividend_yield": 0.011446560059277723
+    }
+  ],
+  "svi_per_slice": [
+    {
+      "expiry": "15 Jan 2027",
+      "rmse_vol_pts": 0.5292742201047694,
+      "inside_bid_ask": 0.3238095238095238,
+      "min_g_on_wide_axis": -0.15021545314413098,
+      "butterfly_free_on_wide_axis": false,
+      "atm_skew": -0.8851299322570365
+    },
+    {
+      "expiry": "19 Mar 2027",
+      "rmse_vol_pts": 0.25359945334353007,
+      "inside_bid_ask": 0.30526315789473685,
+      "min_g_on_wide_axis": -1.1135920162364188,
+      "butterfly_free_on_wide_axis": false,
+      "atm_skew": -0.5918602921320085
+    },
+    {
+      "expiry": "17 Jun 2027",
+      "rmse_vol_pts": 0.20190658935597391,
+      "inside_bid_ask": 0.19148936170212766,
+      "min_g_on_wide_axis": -1.4380258222880133,
+      "butterfly_free_on_wide_axis": false,
+      "atm_skew": -0.4425753641421902
+    },
+    {
+      "expiry": "17 Dec 2027",
+      "rmse_vol_pts": 0.0934642630577764,
+      "inside_bid_ask": 0.26973684210526316,
+      "min_g_on_wide_axis": -2.1073066854320612,
+      "butterfly_free_on_wide_axis": false,
+      "atm_skew": -0.318755331796245
+    }
+  ],
+  "svi_calendar_checks": [
+    {
+      "between": "15 Jan 2027 / 19 Mar 2027",
+      "min_total_variance_increase": 0.0032019462714522606,
+      "calendar_free": true,
+      "worst_k": 0.16700000000000004
+    },
+    {
+      "between": "19 Mar 2027 / 17 Jun 2027",
+      "min_total_variance_increase": -0.09567441769665291,
+      "calendar_free": false,
+      "worst_k": 0.6989999999999998
+    },
+    {
+      "between": "17 Jun 2027 / 17 Dec 2027",
+      "min_total_variance_increase": 0.006117195530040032,
+      "calendar_free": true,
+      "worst_k": 0.357
+    }
+  ],
+  "ssvi": {
+    "params": {
+      "rho": -0.6964515310384161,
+      "eta": 1.1665657306875998,
+      "gamma": 0.4640595418850415
+    },
+    "butterfly_free": true,
+    "calendar_free": true,
+    "max_theta_phi_1_plus_rho": 0.3404735177815692,
+    "max_theta_phi2_1_plus_rho": 1.7549005567886309,
+    "slices": [
+      {
+        "expiry": "15 Jan 2027",
+        "theta": 0.0036125654728275105,
+        "rmse_vol_pts": 2.462790718592953,
+        "inside_bid_ask": 0.2,
+        "atm_skew": -1.115123584185996
+      },
+      {
+        "expiry": "19 Mar 2027",
+        "theta": 0.010040623904608213,
+        "rmse_vol_pts": 0.7306816165844024,
+        "inside_bid_ask": 0.3368421052631579,
+        "atm_skew": -0.6704591369431633
+      },
+      {
+        "expiry": "17 Jun 2027",
+        "theta": 0.019903236903893548,
+        "rmse_vol_pts": 0.6118589856765732,
+        "inside_bid_ask": 0.16489361702127658,
+        "atm_skew": -0.49014372244087523
+      },
+      {
+        "expiry": "17 Dec 2027",
+        "theta": 0.038937916369466724,
+        "rmse_vol_pts": 0.3542778594390353,
+        "inside_bid_ask": 0.17105263157894737,
+        "atm_skew": -0.35260653111774093
+      }
+    ]
+  },
+  "atm_skew_term_structure_svi": {
+    "maturities": [
+      0.08767123287671233,
+      0.2602739726027397,
+      0.5068493150684932,
+      1.0082191780821919
+    ],
+    "abs_atm_skew": [
+      0.8851299322570365,
+      0.5918602921320085,
+      0.4425753641421902,
+      0.318755331796245
+    ],
+    "power_law_exponent": -0.4165217968109365,
+    "implied_hurst_if_rough": 0.08347820318906352,
+    "skew_at_1y": 0.3279854594352224
+  },
+  "heston_joint_calibration": {
+    "params": {
+      "kappa": 4.267710761766205,
+      "theta": 0.05975696801119084,
+      "xi": 1.4416506764550465,
+      "rho": -0.7685787070977911,
+      "v0": 0.05258427353539401,
+      "feller_ratio": 0.2454106735329257
+    },
+    "seconds": 2.21931150599994,
+    "slices": [
+      {
+        "expiry": "15 Jan 2027",
+        "rmse_vol_pts": 4.157599694513053,
+        "inside_bid_ask": 0.11428571428571428
+      },
+      {
+        "expiry": "19 Mar 2027",
+        "rmse_vol_pts": 0.7246740053711697,
+        "inside_bid_ask": 0.13157894736842105
+      },
+      {
+        "expiry": "17 Jun 2027",
+        "rmse_vol_pts": 0.5405625390494001,
+        "inside_bid_ask": 0.1276595744680851
+      },
+      {
+        "expiry": "17 Dec 2027",
+        "rmse_vol_pts": 0.28708608448016465,
+        "inside_bid_ask": 0.02631578947368421
+      }
+    ]
+  },
+  "bates_joint_calibration": {
+    "params": {
+      "kappa": 3.277530284238111,
+      "theta": 0.05776958399693895,
+      "xi": 1.5140460434659877,
+      "rho": -0.8129643090611359,
+      "v0": 0.04664188337757292,
+      "lambda": 4.9999999926761465,
+      "mu_j": -0.03340055243177112,
+      "sigma_j": 0.01000000000010302,
+      "feller_ratio": 0.16519533682771156
+    },
+    "seconds": 11.509536503000163,
+    "slices": [
+      {
+        "expiry": "15 Jan 2027",
+        "rmse_vol_pts": 3.8258729097967867,
+        "inside_bid_ask": 0.21428571428571427
+      },
+      {
+        "expiry": "19 Mar 2027",
+        "rmse_vol_pts": 0.5131857667774579,
+        "inside_bid_ask": 0.03684210526315789
+      },
+      {
+        "expiry": "17 Jun 2027",
+        "rmse_vol_pts": 0.39187128163915647,
+        "inside_bid_ask": 0.2074468085106383
+      },
+      {
+        "expiry": "17 Dec 2027",
+        "rmse_vol_pts": 0.2842373676257571,
+        "inside_bid_ask": 0.10526315789473684
+      }
+    ]
+  }
+}
