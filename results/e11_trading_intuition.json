@@ -1,0 +1,197 @@
+{
+  "coin_p055": {
+    "kelly_fraction": 0.10000000000000009,
+    "rows": [
+      {
+        "fraction_of_kelly": 0.25,
+        "bet_size": 0.025000000000000022,
+        "median_wealth": 8.916676894980023,
+        "mean_wealth": 11.946699104907612,
+        "prob_ending_below_start": 0.004,
+        "prob_falling_below_half_of_start": 0.0082,
+        "median_max_drawdown": 0.35602531960535877
+      },
+      {
+        "fraction_of_kelly": 0.5,
+        "bet_size": 0.050000000000000044,
+        "median_wealth": 42.632113989397595,
+        "mean_wealth": 144.49773409077795,
+        "prob_ending_below_start": 0.0092,
+        "prob_falling_below_half_of_start": 0.108,
+        "median_max_drawdown": 0.6140649436876948
+      },
+      {
+        "fraction_of_kelly": 1.0,
+        "bet_size": 0.10000000000000009,
+        "median_wealth": 149.66011848655148,
+        "mean_wealth": 24928.065376757877,
+        "prob_ending_below_start": 0.0592,
+        "prob_falling_below_half_of_start": 0.479,
+        "median_max_drawdown": 0.8950513667165914
+      },
+      {
+        "fraction_of_kelly": 1.5,
+        "bet_size": 0.15000000000000013,
+        "median_wealth": 41.91107166923157,
+        "mean_wealth": 1651316.7241593816,
+        "prob_ending_below_start": 0.2128,
+        "prob_falling_below_half_of_start": 0.7562,
+        "median_max_drawdown": 0.9844111629267488
+      },
+      {
+        "fraction_of_kelly": 2.0,
+        "bet_size": 0.20000000000000018,
+        "median_wealth": 0.8713235907891224,
+        "mean_wealth": 12732225.562877499,
+        "prob_ending_below_start": 0.5124,
+        "prob_falling_below_half_of_start": 0.919,
+        "median_max_drawdown": 0.9992634039382426
+      },
+      {
+        "fraction_of_kelly": 3.0,
+        "bet_size": 0.30000000000000027,
+        "median_wealth": 9.182517721609614e-08,
+        "mean_wealth": 348321.6808602582,
+        "prob_ending_below_start": 0.962,
+        "prob_falling_below_half_of_start": 0.996,
+        "median_max_drawdown": 0.9999999991637601
+      }
+    ]
+  },
+  "real_sizing": {
+    "sp500_monthly": {
+      "months": 274,
+      "mean_monthly": 0.007947556236954981,
+      "std_monthly": 0.04413025144387104,
+      "worst_month": {
+        "start": 20200210,
+        "return": -0.1821878290857346
+      },
+      "kelly_empirical_leverage": 3.3240880931000603,
+      "kelly_mean_variance_leverage": 4.0809456017088985,
+      "max_leverage_before_ruin": 5.4888408573627405,
+      "in_sample_paths": {
+        "0.25_kelly": {
+          "terminal_wealth": 5.046921557421621,
+          "max_drawdown": 0.48725592216373126,
+          "ruined": false
+        },
+        "0.5_kelly": {
+          "terminal_wealth": 17.217727825329494,
+          "max_drawdown": 0.7601181708857978,
+          "ruined": false
+        },
+        "1.0_kelly": {
+          "terminal_wealth": 51.61631213230082,
+          "max_drawdown": 0.9648071980501108,
+          "ruined": false
+        }
+      },
+      "annual_growth": {
+        "0.25_kelly": 0.0734689428937787,
+        "0.5_kelly": 0.13274023952266134,
+        "1.0_kelly": 0.18853662218488187
+      }
+    },
+    "short_straddle_delta_hedged_per_unit_notional": {
+      "months": 274,
+      "mean_monthly": 0.007919086128781196,
+      "std_monthly": 0.01409522526634689,
+      "worst_month": {
+        "start": 20080904,
+        "return": -0.09273944486209731
+      },
+      "kelly_empirical_leverage": 10.113618610251992,
+      "kelly_mean_variance_leverage": 39.85942453342339,
+      "max_leverage_before_ruin": 10.782898274698438,
+      "in_sample_paths": {
+        "0.25_kelly": {
+          "terminal_wealth": 191.24386941071373,
+          "max_drawdown": 0.3868062887626319,
+          "ruined": false
+        },
+        "0.5_kelly": {
+          "terminal_wealth": 22173.575310929817,
+          "max_drawdown": 0.6677296563670488,
+          "ruined": false
+        },
+        "1.0_kelly": {
+          "terminal_wealth": 17739461.140099004,
+          "max_drawdown": 0.9787523820323102,
+          "ruined": false
+        }
+      },
+      "annual_growth": {
+        "0.25_kelly": 0.2587037935965488,
+        "0.5_kelly": 0.5499888423924213,
+        "1.0_kelly": 1.0771690519889843
+      }
+    },
+    "short_straddle_out_of_sample": {
+      "kelly_from_first_half": 9.661653314034064,
+      "first_half_end": 20150609,
+      "second_half_full_kelly": {
+        "terminal_wealth": 6876.6626651043,
+        "max_drawdown": 0.7595950789211328,
+        "ruined": false
+      },
+      "second_half_half_kelly": {
+        "terminal_wealth": 133.76188058016234,
+        "max_drawdown": 0.40789713131027194,
+        "ruined": false
+      }
+    }
+  },
+  "market_making_game_true_130_prior_100_20_signal_noise_10": {
+    "half_width_1": {
+      "error_after_5": 5.343096247741778,
+      "error_after_20": 2.35165534885132,
+      "error_after_40": 1.5395783810194075,
+      "fill_rate": 0.93175,
+      "pnl_after_40": -48.17538262663606
+    },
+    "half_width_3": {
+      "error_after_5": 5.246452045571787,
+      "error_after_20": 2.0578710471362367,
+      "error_after_40": 1.4730725802487015,
+      "fill_rate": 0.7886250000000001,
+      "pnl_after_40": 16.695074466351944
+    },
+    "half_width_8": {
+      "error_after_5": 4.489118623482869,
+      "error_after_20": 2.086958855192581,
+      "error_after_40": 1.4052759384663378,
+      "fill_rate": 0.465625,
+      "pnl_after_40": 85.09589884831855
+    },
+    "half_width_15": {
+      "error_after_5": 4.915066604415483,
+      "error_after_20": 2.432127282643501,
+      "error_after_40": 1.7009403309177973,
+      "fill_rate": 0.184,
+      "pnl_after_40": 60.74489348231217
+    }
+  },
+  "winners_curse_signal_noise_5": [
+    {
+      "bidders": 2,
+      "naive_winner_profit": -2.8350352726114565,
+      "shade_needed": 2.820947917738782
+    },
+    {
+      "bidders": 5,
+      "naive_winner_profit": -5.8258578069668765,
+      "shade_needed": 5.814822368202598
+    },
+    {
+      "bidders": 10,
+      "naive_winner_profit": -7.683651048260137,
+      "shade_needed": 7.693763654175866
+    },
+    {
+      "bidders": 30,
+      "naive_winner_profit": -10.214673273972661,
+      "shade_needed": 10.213804220857556
+    }
+  ]
+}

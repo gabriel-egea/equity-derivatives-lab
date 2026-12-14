@@ -17,6 +17,7 @@ Each module answers a concrete trading question with a measured result and the t
 | 10 | Book risk | cash Greeks, scenario grids, P&L explain, stress replays, VaR/ES; a short-vol SPX book loses $26M on 16 Mar 2020 ([doc](docs/08_book_risk_and_stress.md)) |
 | 11 | Hedging | discrete error, cost-risk frontier, Whalley-Wilmott, gamma scalping SPX 2004-2026 (−19% of premium per month), minimum-variance delta, gap risk ([doc](docs/09_hedging.md)) |
 | 12 | Market making | Avellaneda-Stoikov, Glosten-Milgrom, adverse selection, SPX option desk on 2004-2026 moves (Sharpe 3.6 to 4.2 with vega skewing), box rates, pin risk ([doc](docs/10_market_making.md)) |
+| 16 | Trading intuition | Kelly on real strategies (μ/σ² says 40x for a short straddle, the tail says 10x), market-making game, winner's curse ([doc](docs/11_trading_intuition.md)) |
 | 17 | Engineering and validation | in progress |
 | 1 | Closed forms | Black-Scholes-Merton, Black-76, Bachelier and 15 Greeks done ([doc](docs/01_black_family.md)) |
 
