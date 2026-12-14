@@ -94,12 +94,12 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 
 ## Part 6. Implied volatility and quoting conventions
 
-- [ ] [core] Solvers: Newton, Brent, initial guesses (Brenner-Subrahmanyam, Corrado-Miller)
+- [x] [core] Solvers: Newton, Brent, initial guesses (Brenner-Subrahmanyam, Corrado-Miller)
 - [ ] [adv] Jäckel "Let's Be Rational": machine precision in two iterations
 - [ ] [adv] De-americanization: implied European prices from American quotes; using OTM options only
 - [ ] [core] Strike spaces: absolute strike, K/F, log-moneyness, standardized moneyness k/(σ√T), delta space (spot, forward, premium-adjusted)
 - [ ] [core] ATM definitions: ATM spot, ATM forward, delta-neutral straddle
-- [ ] [core] Bid and ask implied vols, vol spread, vega weighting
+- [x] [core] Bid and ask implied vols, vol spread, vega weighting
 
 **Observe:** solver failures on short-dated deep OTM options; error from ignoring early exercise on American single-stock options; how the smile looks in each strike space.
 
