@@ -20,6 +20,7 @@ Each module answers a concrete trading question with a measured result and the t
 | 16 | Trading intuition | Kelly on real strategies (μ/σ² says 40x for a short straddle, the tail says 10x), market-making game, winner's curse ([doc](docs/11_trading_intuition.md)) |
 | 3 | PDE methods | Crank-Nicolson + Rannacher, American (penalty, PSOR), barriers, discrete dividends, Dupire forward PDE reprices the SPX smile to 0.001 vol pt and exposes an SVI wing arbitrage ([doc](docs/12_pde_methods.md)) |
 | 5 | Fourier methods | COS, Carr-Madan FFT, Lewis; seven models calibrated to the SPX smile in seconds (Bates 0.16 vol pt RMSE, Heston degenerate on one expiry) ([doc](docs/13_fourier_methods_and_levy_models.md)) |
+| 1 (adv) | Closed-form exotics | digitals, barriers, lookbacks, Asians, compound, chooser, CEV, BAW, BS2002, each checked by an independent method; skew is a third of an ATM SPX digital; barrier model risk ([doc](docs/14_closed_form_exotics.md)) |
 | 17 | Engineering and validation | in progress |
 | 1 | Closed forms | Black-Scholes-Merton, Black-76, Bachelier and 15 Greeks done ([doc](docs/01_black_family.md)) |
 

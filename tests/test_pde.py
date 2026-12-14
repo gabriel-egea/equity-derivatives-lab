@@ -120,3 +120,11 @@ def test_forward_and_backward_agree_under_local_vol():
     for strike in (85.0, 100.0, 115.0):
         back = black_scholes_pde(100.0, strike, 0.5, 0.02, 0.0, 0.0, "call", n_space=500, n_time=250, vol_fn=lv).price
         assert np.interp(strike, K, C) == pytest.approx(back, abs=5e-3)
+
+
+def test_digital_and_no_touch_on_the_grid():
+    from edlab.formulas.exotics import cash_or_nothing, no_touch
+    d = black_scholes_pde(100.0, 105.0, 0.5, 0.03, 0.25, 0.01, "digital-call", n_space=800, n_time=400).price
+    assert d == pytest.approx(cash_or_nothing(100.0, 105.0, 0.5, 0.03, 0.25, 0.01), abs=2e-3)
+    nt = black_scholes_pde(100.0, 85.0, 0.5, 0.03, 0.25, 0.01, "digital-call", barrier=85.0, barrier_type="down-and-out", n_space=800, n_time=400).price
+    assert nt == pytest.approx(no_touch(100.0, 85.0, 0.5, 0.03, 0.25, 0.01), abs=1e-3)

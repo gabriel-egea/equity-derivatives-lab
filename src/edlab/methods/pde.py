@@ -96,6 +96,10 @@ class PDEResult:
 
 
 def _payoff(S, K, kind):
+    if kind == "digital-call":
+        return (S > K).astype(float)
+    if kind == "digital-put":
+        return (S < K).astype(float)
     return np.maximum(S - K, 0.0) if kind == "call" else np.maximum(K - S, 0.0)
 
 
@@ -114,27 +118,36 @@ def black_scholes_pde(S0, K, T, r, vol, q=0.0, kind="call", american=False, n_sp
             s_low = barrier
         elif barrier_type == "up-and-out":
             s_high = barrier
+        elif barrier_type == "double-out":
+            s_low, s_high = barrier
         else:
             raise ValueError(barrier_type)
     S = sinh_grid(s_low, s_high, K, n_space) if grid == "sinh" else uniform_grid(s_low, s_high, n_space)
     payoff = _payoff(S, K, kind)
     V = payoff.copy()
     if barrier is not None:
-        V[0 if barrier_type == "down-and-out" else -1] = 0.0
+        if barrier_type in ("down-and-out", "double-out"):
+            V[0] = 0.0
+        if barrier_type in ("up-and-out", "double-out"):
+            V[-1] = 0.0
     dt = T / n_time
     divs = sorted(((T - t, D) for t, D in dividends if 0 < t < T), key=lambda x: x[0])
 
     def boundary(tau):
-        lo_val = 0.0 if kind == "call" else (K if american else K * math.exp(-r * tau)) - S[0] * math.exp(-q * tau)
-        hi_val = S[-1] * math.exp(-q * tau) - K * math.exp(-r * tau) if kind == "call" else 0.0
+        if kind.startswith("digital"):
+            lo_val = math.exp(-r * tau) if kind == "digital-put" else 0.0
+            hi_val = math.exp(-r * tau) if kind == "digital-call" else 0.0
+        else:
+            lo_val = 0.0 if kind == "call" else (K if american else K * math.exp(-r * tau)) - S[0] * math.exp(-q * tau)
+            hi_val = S[-1] * math.exp(-q * tau) - K * math.exp(-r * tau) if kind == "call" else 0.0
         if american and kind == "call":
             hi_val = max(hi_val, S[-1] - K)
         if american and kind == "put":
             lo_val = max(lo_val, K - S[0])
         if barrier is not None:
-            if barrier_type == "down-and-out":
+            if barrier_type in ("down-and-out", "double-out"):
                 lo_val = 0.0
-            else:
+            if barrier_type in ("up-and-out", "double-out"):
                 hi_val = 0.0
         return lo_val, hi_val
 

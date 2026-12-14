@@ -1,0 +1,194 @@
+{
+  "digitals": [
+    {
+      "strike_over_forward": 0.85,
+      "strike_vol": 0.29378060662776234,
+      "digital_flat_vol_pct": 83.3049142106054,
+      "digital_with_skew_pct": 90.57312009097465,
+      "digital_local_vol_pde_pct": 90.56745425316727,
+      "skew_adjustment_pct_points": 7.26820588036926
+    },
+    {
+      "strike_over_forward": 0.9,
+      "strike_vol": 0.25896239434852475,
+      "digital_flat_vol_pct": 75.81328014842242,
+      "digital_with_skew_pct": 85.27057596074967,
+      "digital_local_vol_pde_pct": 85.27240751301105,
+      "skew_adjustment_pct_points": 9.45729581232725
+    },
+    {
+      "strike_over_forward": 0.95,
+      "strike_vol": 0.22566147564272623,
+      "digital_flat_vol_pct": 64.28354074420017,
+      "digital_with_skew_pct": 75.72327196117874,
+      "digital_local_vol_pde_pct": 75.74394521196858,
+      "skew_adjustment_pct_points": 11.439731216978577
+    },
+    {
+      "strike_over_forward": 1.0,
+      "strike_vol": 0.1947539848751137,
+      "digital_flat_vol_pct": 47.4178510585309,
+      "digital_with_skew_pct": 59.159399284493695,
+      "digital_local_vol_pde_pct": 59.21191314309981,
+      "skew_adjustment_pct_points": 11.741548225962795
+    },
+    {
+      "strike_over_forward": 1.05,
+      "strike_vol": 0.16788526376576096,
+      "digital_flat_vol_pct": 26.673231299584867,
+      "digital_with_skew_pct": 35.077443963377185,
+      "digital_local_vol_pde_pct": 35.14389197912951,
+      "skew_adjustment_pct_points": 8.404212663792322
+    },
+    {
+      "strike_over_forward": 1.1,
+      "strike_vol": 0.14788842166289454,
+      "digital_flat_vol_pct": 9.542384994272668,
+      "digital_with_skew_pct": 12.442631861102676,
+      "digital_local_vol_pde_pct": 12.487630304191267,
+      "skew_adjustment_pct_points": 2.9002468668300088
+    }
+  ],
+  "one_touch_down": [
+    {
+      "barrier_over_spot": 0.95,
+      "vol_at_barrier": 0.233406887298444,
+      "one_touch_atm_vol_pct": 57.4200524890199,
+      "one_touch_barrier_vol_pct": 64.51216185198922,
+      "one_touch_local_vol_pct": 54.60667418961116
+    },
+    {
+      "barrier_over_spot": 0.9,
+      "vol_at_barrier": 0.2666956432758701,
+      "one_touch_atm_vol_pct": 26.251374622853074,
+      "one_touch_barrier_vol_pct": 42.50082535294173,
+      "one_touch_local_vol_pct": 31.03224452756155
+    },
+    {
+      "barrier_over_spot": 0.85,
+      "vol_at_barrier": 0.3013384525532594,
+      "one_touch_atm_vol_pct": 8.852497164232641,
+      "one_touch_barrier_vol_pct": 28.527586844554055,
+      "one_touch_local_vol_pct": 18.379880632444625
+    },
+    {
+      "barrier_over_spot": 0.8,
+      "vol_at_barrier": 0.3369819594796958,
+      "one_touch_atm_vol_pct": 2.04762940832921,
+      "one_touch_barrier_vol_pct": 19.50449184047437,
+      "one_touch_local_vol_pct": 11.331122427188955
+    },
+    {
+      "barrier_over_spot": 0.7,
+      "vol_at_barrier": 0.41084772327243413,
+      "one_touch_atm_vol_pct": 0.024712696656625788,
+      "one_touch_barrier_vol_pct": 9.4571193465651,
+      "one_touch_local_vol_pct": 4.723502181061312
+    }
+  ],
+  "exotics_sheet_atm_vol": {
+    "spot": 6987.58398200948,
+    "atm_vol": 0.1947539848751137,
+    "vanilla_atm_call": 321.0659795813236,
+    "prices": {
+      "Asian call, 13 weekly fixings (Levy)": {
+        "index_points": 192.37949887351058,
+        "pct_of_spot": 2.753161884977966,
+        "ratio_to_vanilla": 0.5991899207894192
+      },
+      "Asian call, geometric continuous": {
+        "index_points": 177.98400741228625,
+        "pct_of_spot": 2.5471465941666125,
+        "ratio_to_vanilla": 0.5543533688757087
+      },
+      "Lookback call, floating strike": {
+        "index_points": 578.7706008670217,
+        "pct_of_spot": 8.282842858950222,
+        "ratio_to_vanilla": 1.8026531544131523
+      },
+      "Lookback put, floating strike": {
+        "index_points": 525.5796963740897,
+        "pct_of_spot": 7.521622605571093,
+        "ratio_to_vanilla": 1.6369834544894981
+      },
+      "Chooser, choose in 1 month": {
+        "index_points": 436.9461820009675,
+        "pct_of_spot": 6.253179684508223,
+        "ratio_to_vanilla": 1.3609233297490877
+      },
+      "Straddle (for comparison)": {
+        "index_points": 554.6667915661468,
+        "pct_of_spot": 7.937890878939196,
+        "ratio_to_vanilla": 1.7275788368778384
+      },
+      "Call on a 3-month ATM call, strike 2% of spot, 1 month": {
+        "index_points": 196.09489238540647,
+        "pct_of_spot": 2.806333246087352,
+        "ratio_to_vanilla": 0.6107619768407668
+      },
+      "Double knock-out call, 85%-115%": {
+        "index_points": 130.36217632680427,
+        "pct_of_spot": 1.8656258967683261,
+        "ratio_to_vanilla": 0.4060292420168563
+      }
+    }
+  },
+  "american_approximations_spy_puts": [
+    {
+      "moneyness": 0.8,
+      "pde": 4.333942822368325,
+      "baw": 4.357264931590253,
+      "bs2002": 4.320917253054404,
+      "baw_error_pct_of_premium": 115.43045834619319,
+      "bs2002_error_pct_of_premium": -64.46875888534016
+    },
+    {
+      "moneyness": 0.9,
+      "pde": 10.029515620557351,
+      "baw": 10.053235355997638,
+      "bs2002": 9.989268907183146,
+      "baw_error_pct_of_premium": 31.09300823551511,
+      "bs2002_error_pct_of_premium": -52.75739240629117
+    },
+    {
+      "moneyness": 0.95,
+      "pde": 16.116870520407566,
+      "baw": 16.12446500694543,
+      "bs2002": 16.043420671033743,
+      "baw_error_pct_of_premium": 4.510534488572911,
+      "bs2002_error_pct_of_premium": -43.62349938067582
+    },
+    {
+      "moneyness": 1.0,
+      "pde": 26.382352213820873,
+      "baw": 26.33515196452719,
+      "bs2002": 26.254280797879915,
+      "baw_error_pct_of_premium": -11.818034524094534,
+      "bs2002_error_pct_of_premium": -32.06661909182827
+    },
+    {
+      "moneyness": 1.05,
+      "pde": 43.84432920602939,
+      "baw": 43.6642311622846,
+      "bs2002": 43.659381269618905,
+      "baw_error_pct_of_premium": -17.413253929960582,
+      "bs2002_error_pct_of_premium": -17.88217858213778
+    },
+    {
+      "moneyness": 1.1,
+      "pde": 70.93790748048127,
+      "baw": 70.726535913015,
+      "bs2002": 70.84262819404842,
+      "baw_error_pct_of_premium": -7.69588084969046,
+      "bs2002_error_pct_of_premium": -3.469047633134423
+    },
+    {
+      "moneyness": 1.2,
+      "pde": 140.35776884110112,
+      "baw": 140.35776884110112,
+      "bs2002": 140.35776884110112,
+      "baw_error_pct_of_premium": 0.0,
+      "bs2002_error_pct_of_premium": 0.0
+    }
+  ]
+}
