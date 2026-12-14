@@ -21,6 +21,7 @@ Each module answers a concrete trading question with a measured result and the t
 | 3 | PDE methods | Crank-Nicolson + Rannacher, American (penalty, PSOR), barriers, discrete dividends, Dupire forward PDE reprices the SPX smile to 0.001 vol pt and exposes an SVI wing arbitrage ([doc](docs/12_pde_methods.md)) |
 | 5 | Fourier methods | COS, Carr-Madan FFT, Lewis; seven models calibrated to the SPX smile in seconds (Bates 0.16 vol pt RMSE, Heston degenerate on one expiry) ([doc](docs/13_fourier_methods_and_levy_models.md)) |
 | 1 (adv) | Closed-form exotics | digitals, barriers, lookbacks, Asians, compound, chooser, CEV, BAW, BS2002, each checked by an independent method; skew is a third of an ATM SPX digital; barrier model risk ([doc](docs/14_closed_form_exotics.md)) |
+| 4 (adv) | Advanced Monte Carlo | Heston QE vs Euler on SPX parameters, Longstaff-Schwartz with dual bounds, importance sampling (up to 94x fewer paths), Higham repair ([doc](docs/15_monte_carlo_advanced.md)) |
 | 17 | Engineering and validation | in progress |
 | 1 | Closed forms | Black-Scholes-Merton, Black-76, Bachelier and 15 Greeks done ([doc](docs/01_black_family.md)) |
 
