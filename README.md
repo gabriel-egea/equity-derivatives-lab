@@ -8,6 +8,7 @@ Each module answers a concrete trading question with a measured result and the t
 
 | Part | Topic | Status |
 |---|---|---|
+| 0 | Market conventions | implied forward and financing rate from put-call parity, tested on real SPX options ([doc](docs/02_implied_forward.md)) |
 | 17 | Engineering and validation | in progress |
 | 1 | Closed forms | Black-Scholes-Merton, Black-76, Bachelier and 15 Greeks done ([doc](docs/01_black_family.md)) |
 
