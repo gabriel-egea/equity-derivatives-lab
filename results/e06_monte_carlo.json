@@ -1,0 +1,52 @@
+{
+  "spot": 7009.442334104119,
+  "forward": 7076.157848709349,
+  "rate": 0.04839602761720657,
+  "dividend_yield": 0.012,
+  "T": 0.2602739726027397,
+  "efficiency_atm_put": {
+    "plain": {
+      "rmse": 1.3789592844827563,
+      "ms_per_price": 1.9765264000019063,
+      "speedup_at_equal_accuracy": 1.0
+    },
+    "antithetic": {
+      "rmse": 1.02430843136594,
+      "ms_per_price": 1.481023166665333,
+      "speedup_at_equal_accuracy": 2.418700859942748
+    },
+    "control variate": {
+      "rmse": 0.7713311443472184,
+      "ms_per_price": 3.268829600002239,
+      "speedup_at_equal_accuracy": 1.932553338498719
+    },
+    "Sobol (randomized)": {
+      "rmse": 0.0012899671808010277,
+      "ms_per_price": 3.580682599999818,
+      "speedup_at_equal_accuracy": 630786.4532225865
+    }
+  },
+  "down_and_in_put_K100_H80": {
+    "ATM vol": {
+      "vol": 0.1947539848751137,
+      "continuous_formula": 39.53857499505996,
+      "daily_monitoring_mc": 34.133996847134945,
+      "daily_mc_std_error": 0.3465711672367458,
+      "vanilla_put": 276.8600032743867
+    },
+    "vol at the barrier (80%)": {
+      "vol": 0.3296810914395419,
+      "continuous_formula": 292.5380866913429,
+      "daily_monitoring_mc": 270.12201685006386,
+      "daily_mc_std_error": 0.8718226816257552,
+      "vanilla_put": 468.31152898965934
+    },
+    "vol at 90%": {
+      "vol": 0.25896239434852475,
+      "continuous_formula": 144.87806564829464,
+      "daily_monitoring_mc": 129.86927789965827,
+      "daily_mc_std_error": 0.6473103952023005,
+      "vanilla_put": 368.0216967068823
+    }
+  }
+}

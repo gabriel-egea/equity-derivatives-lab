@@ -32,7 +32,8 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 - [ ] [core] Digital (cash and asset-or-nothing), gap, power options
 - [ ] [adv] Exchange option (Margrabe), spread option (Kirk), quanto options
 - [ ] [adv] Compound options (Geske), chooser options
-- [ ] [adv] Lookbacks (Goldman-Sosin-Gatto), continuous single barriers (Reiner-Rubinstein), double barriers (Ikeda-Kunitomo), one-touch and no-touch
+- [x] [adv] Continuous single barriers (Reiner-Rubinstein)
+- [ ] [adv] Lookbacks (Goldman-Sosin-Gatto), double barriers (Ikeda-Kunitomo), one-touch and no-touch
 - [ ] [core] Geometric Asian closed form; arithmetic Asian approximations (Turnbull-Wakeman, Levy)
 - [ ] [adv] Basket options by moment matching
 - [ ] [adv] American approximations: Barone-Adesi-Whaley, Bjerksund-Stensland 2002, Ju-Zhong
@@ -69,15 +70,15 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 
 ## Part 4. Monte Carlo
 
-- [ ] [core] Exact GBM simulation; Euler, Milstein and log-Euler schemes; weak vs strong error
+- [x] [core] Exact GBM simulation; Euler, Milstein and log-Euler schemes; weak vs strong error
 - [ ] [adv] Heston simulation: full truncation Euler, Andersen QE scheme; Broadie-Kaya exact scheme [expert]
-- [ ] [core] Variance reduction: antithetic, control variates (single, multiple, regression-based)
+- [x] [core] Variance reduction: antithetic, control variates (single, multiple, regression-based)
 - [ ] [adv] Importance sampling for deep out-of-the-money options, stratification, moment matching, conditional Monte Carlo
-- [ ] [adv] Quasi-Monte Carlo: Sobol and Halton sequences, scrambling, Brownian bridge and PCA path construction, randomized QMC error bars
+- [x] [adv] Quasi-Monte Carlo: scrambled Sobol, Brownian bridge construction, randomized QMC error bars (Halton and PCA still to do)
 - [ ] [adv] American options: Longstaff-Schwartz; dual upper bound (Andersen-Broadie) [expert]
 - [ ] [core] Multi-asset: Cholesky; repairing a non positive-definite correlation matrix (Higham)
-- [ ] [adv] Discrete vs continuous barrier: Brownian bridge crossing probability, Broadie-Glasserman-Kou correction
-- [ ] [adv] Monte Carlo Greeks: bump with common random numbers, pathwise, likelihood ratio, mixed estimators
+- [x] [adv] Discrete vs continuous barrier: Brownian bridge crossing probability, Broadie-Glasserman-Kou correction
+- [x] [adv] Monte Carlo Greeks: bump with common random numbers, pathwise, likelihood ratio, mixed estimators
 - [ ] [expert] Adjoint algorithmic differentiation (AAD) for all Greeks at once
 - [ ] [adv] Performance: vectorization, Numba, a C++ kernel through pybind11
 

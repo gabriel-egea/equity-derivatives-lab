@@ -17,7 +17,7 @@ All binomial trees share the same backward induction, V = e^{−rΔt}[p·V_up + 
 | Jarrow-Rudd | log steps centred on the drift (r − q − σ²/2)Δt | equal-probability tree, re-balanced to be risk-neutral |
 | Tian | u, d match the first three moments of the lognormal step | better matching of skewness |
 | Leisen-Reimer | p = h(d₂), p* = h(d₁) with the Peizer-Pratt inversion h; odd N | the tree is built so that the terminal node at the strike reproduces N(d₁), N(d₂) |
-| Trinomial (Kamrad-Ritchken) | three branches, stretch λ = √1.5 | a explicit finite-difference scheme in disguise |
+| Trinomial (Kamrad-Ritchken) | three branches, stretch λ = √1.5 | an explicit finite-difference scheme in disguise |
 | BBS smoothing | Black-Scholes values at the penultimate step | removes the kink of the payoff from the grid |
 | Richardson | (N₂·P(N₂) − N₁·P(N₁)) / (N₂ − N₁) | cancels the leading 1/N error term |
 
@@ -50,7 +50,7 @@ Greeks come from the first two time steps: delta from the two nodes at step 1, g
 | CRR + BBS + Richardson | 1.1 | 6.2e−5 | 2.2e−5 | 10.4 ms |
 | Trinomial | 0.8 | 1.9e−3 | 5.4e−4 | 12.6 ms |
 
-For the same cost, Leisen-Reimer is about 7,600 times more accurate than CRR. CRR oscillates because the strike falls on or between nodes depending on the parity of N (note 01 of the old project), which is why its fitted order is unstable.
+For the same cost, Leisen-Reimer is about 7,600 times more accurate than CRR. CRR oscillates because the strike falls on or between nodes depending on the parity of N, which is why its fitted order is unstable.
 
 ## Real data: the value of early exercise on S&P 500 puts
 
