@@ -256,10 +256,10 @@ This is where views are formed: is volatility rich or cheap, is skew too steep, 
 
 The questions market makers use to test how traders think under uncertainty.
 
-- [ ] [core] Expected value, variance and sizing: Kelly criterion and fractional Kelly
-- [ ] [core] Bayesian updating from order flow
-- [ ] [core] Market-making games: quoting a fair value and width on an uncertain quantity, updating after fills
-- [ ] [adv] Simulated trading games: adverse selection and the winner's curse
+- [x] [core] Expected value, variance and sizing: Kelly criterion and fractional Kelly
+- [x] [core] Bayesian updating from order flow
+- [x] [core] Market-making games: quoting a fair value and width on an uncertain quantity, updating after fills
+- [x] [adv] Simulated trading games: adverse selection and the winner's curse
 
 **Observe:** growth and drawdown of full vs fractional Kelly; how quickly quotes converge when updating on fills.
 
