@@ -58,13 +58,14 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 
 ## Part 3. PDE methods
 
-- [ ] [core] Explicit, implicit and Crank-Nicolson schemes; von Neumann stability
-- [ ] [adv] Rannacher smoothing; non-uniform grids concentrated at the strike and barriers
-- [ ] [adv] American options: PSOR, Brennan-Schwartz, penalty method, Ikonen-Toivanen operator splitting
-- [ ] [adv] Barriers on the grid; discrete dividends as jump conditions
+- [x] [core] Explicit, implicit and Crank-Nicolson schemes; von Neumann stability
+- [x] [adv] Rannacher smoothing; non-uniform grids concentrated at the strike and barriers
+- [x] [adv] American options: PSOR, penalty method
+- [ ] [adv] American options: Brennan-Schwartz, Ikonen-Toivanen operator splitting
+- [x] [adv] Barriers on the grid; discrete dividends as jump conditions
 - [ ] [expert] 2D PDE for Heston with ADI schemes (Douglas, Craig-Sneyd, Hundsdorfer-Verwer)
-- [ ] [expert] Forward PDE (Fokker-Planck / Dupire) to price all strikes in one solve
-- [ ] [core] Greeks from the grid
+- [x] [expert] Forward PDE (Fokker-Planck / Dupire) to price all strikes in one solve
+- [x] [core] Greeks from the grid
 
 **Observe:** order 2 convergence of Crank-Nicolson; spurious gamma oscillations without Rannacher; explicit scheme blow-up past the stability limit; speed vs accuracy against trees.
 
@@ -116,6 +117,7 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 - [ ] [adv] Arbitrage repair of a fitted surface
 - [ ] [core] Interpolation in total variance across maturities; event-weighted time
 - [ ] [adv] Wing extrapolation: Lee moment formula, Benaim-Friz tail asymptotics
+- [ ] [adv] Arbitrage-free SVI wings: fit constrained by g ≥ 0 on a wide log-moneyness axis (the current fit fails beyond 2x the forward, see doc 12)
 - [x] [core] Risk-neutral density (Breeden-Litzenberger)
 - [ ] [adv] Risk-neutral moments: model-free implied variance, skewness and kurtosis (Bakshi-Kapadia-Madan)
 - [ ] [adv] Replicating the VIX calculation from an SPX chain
