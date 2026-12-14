@@ -162,15 +162,16 @@ This is where views are formed: is volatility rich or cheap, is skew too steep, 
 
 ## Part 10. Risk and book management
 
-- [ ] [core] Cash Greeks: dollar delta, dollar gamma, vega per vol point, theta per day
-- [ ] [core] Book aggregation over hundreds of positions; netting
+- [x] [core] Cash Greeks: dollar delta, dollar gamma, vega per vol point, theta per day
+- [x] [core] Book aggregation over hundreds of positions; netting
 - [ ] [adv] Vega bucketing by expiry; normalized vega (√T weighting); vega by strike or delta (skew risk)
 - [ ] [adv] Shadow Greeks: smile-adjusted delta and gamma
-- [ ] [core] Scenario grids spot x vol
+- [x] [core] Scenario grids spot x vol
 - [ ] [adv] Surface shift scenarios from PCA (parallel, tilt, twist)
-- [ ] [adv] Historical stress replays: 1987, 2008, February 2018 (Volmageddon), March 2020, 2022
-- [ ] [adv] VaR and Expected Shortfall of an options book: delta-gamma vs full revaluation; backtesting (Kupiec, Christoffersen)
-- [ ] [core] Daily P&L explain (Greeks Taylor vs full revaluation), unexplained P&L monitoring
+- [x] [adv] Historical stress replays: 2008, 2015, February 2018 (Volmageddon), March 2020, 2022 (1987 needs pre-2004 data)
+- [x] [adv] VaR and Expected Shortfall of an options book: delta-gamma vs full revaluation
+- [ ] [adv] VaR backtesting (Kupiec, Christoffersen)
+- [x] [core] Daily P&L explain (Greeks Taylor vs full revaluation), unexplained P&L monitoring
 - [ ] [expert] FRTB P&L attribution test (Spearman, Kolmogorov-Smirnov)
 - [ ] [adv] Risk limits; margin concepts (SPAN, portfolio margin)
 
