@@ -28,15 +28,16 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 ## Part 1. Closed forms and analytic approximations
 
 - [x] [core] Black-Scholes-Merton, Black-76 on forwards, Bachelier (normal model)
-- [ ] [adv] Displaced diffusion (shifted lognormal), CEV
-- [ ] [core] Digital (cash and asset-or-nothing), gap, power options
-- [ ] [adv] Exchange option (Margrabe), spread option (Kirk), quanto options
-- [ ] [adv] Compound options (Geske), chooser options
+- [x] [adv] Displaced diffusion (shifted lognormal), CEV
+- [x] [core] Digital (cash and asset-or-nothing), gap, power options
+- [x] [adv] Exchange option (Margrabe), spread option (Kirk), quanto options
+- [x] [adv] Compound options (Geske), chooser options
 - [x] [adv] Continuous single barriers (Reiner-Rubinstein)
-- [ ] [adv] Lookbacks (Goldman-Sosin-Gatto), double barriers (Ikeda-Kunitomo), one-touch and no-touch
-- [ ] [core] Geometric Asian closed form; arithmetic Asian approximations (Turnbull-Wakeman, Levy)
-- [ ] [adv] Basket options by moment matching
-- [ ] [adv] American approximations: Barone-Adesi-Whaley, Bjerksund-Stensland 2002, Ju-Zhong
+- [x] [adv] Lookbacks (Goldman-Sosin-Gatto), double barriers (Ikeda-Kunitomo), one-touch and no-touch
+- [x] [core] Geometric Asian closed form; arithmetic Asian approximation (Levy)
+- [x] [adv] Basket options by moment matching
+- [x] [adv] American approximations: Barone-Adesi-Whaley, Bjerksund-Stensland 2002
+- [ ] [adv] American approximation: Ju-Zhong
 - [ ] [expert] American options by integral equation (Andersen-Lake-Offengelden fast method)
 - [ ] [adv] Discrete dividends in Black-Scholes: escrowed dividend model and its bias, Haug-Haug-Lewis corrections
 - [x] [core] Analytic Greeks of order 1 and 2 (delta, gamma, vega, theta, rho, vanna, volga, charm)
