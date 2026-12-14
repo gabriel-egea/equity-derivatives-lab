@@ -52,7 +52,7 @@ Roadmap: Part 3. Code: `src/edlab/methods/pde.py`. Tests: `tests/test_pde.py`. E
 
 ![PDE](../results/e12_pde.png)
 
-For a European vanilla, the Leisen-Reimer tree is a hundred times more accurate for a tenth of the time: it puts the strike between nodes and its parameters come from the closed form. The PDE earns its place elsewhere: American exercise with smooth Greeks, barriers, discrete dividends, local volatility, and the forward equation. At equal grid size, Crank-Nicolson is 7 to 17 times more accurate than the fully implicit scheme.
+For a European vanilla, the Leisen-Reimer tree is about a hundred times more accurate in a fifteenth of the time: it puts the strike between nodes and its parameters come from the closed form. The PDE earns its place elsewhere: American exercise with smooth Greeks, barriers, discrete dividends, local volatility, and the forward equation. At equal grid size, Crank-Nicolson is 2 to 17 times more accurate than the fully implicit scheme, the gap widening as the grid is refined.
 
 ## 2. Rannacher smoothing
 

@@ -87,10 +87,11 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 
 ## Part 5. Fourier and transform methods
 
-- [ ] [adv] Characteristic functions: Black-Scholes, Merton, Heston, Bates, Variance Gamma, NIG, CGMY
-- [ ] [adv] Carr-Madan FFT, fractional FFT
-- [ ] [adv] COS method (Fang-Oosterlee), Lewis formula
-- [ ] [adv] Pricing a full strike strip in one pass; use inside calibration loops
+- [x] [adv] Characteristic functions: Black-Scholes, Merton, Heston, Bates, Variance Gamma, NIG, CGMY
+- [x] [adv] Carr-Madan FFT
+- [ ] [adv] Fractional FFT
+- [x] [adv] COS method (Fang-Oosterlee), Lewis formula
+- [x] [adv] Pricing a full strike strip in one pass; use inside calibration loops
 
 **Observe:** precision vs number of terms; speed of a full-surface reprice; failure modes (damping parameter, truncation range).
 
@@ -152,9 +153,10 @@ This is where views are formed: is volatility rich or cheap, is skew too steep, 
 - [ ] [adv] Dupire local volatility from an arbitrage-free SVI surface; pricing under local vol by PDE and Monte Carlo
 - [ ] [expert] Andreasen-Huge local vol calibration
 - [ ] [adv] Heston: calibration with COS, parameter stability over time, Feller condition
-- [ ] [adv] Bates and SVJ (stochastic vol with jumps)
+- [x] [adv] Bates and SVJ (stochastic vol with jumps), single-expiry calibration
 - [ ] [adv] SABR dynamics vs SABR as a smile formula; normal SABR
-- [ ] [adv] Merton and Kou jump diffusions; Variance Gamma, NIG, CGMY
+- [x] [adv] Merton jump diffusion; Variance Gamma, NIG, CGMY
+- [ ] [adv] Kou double-exponential jumps
 - [ ] [expert] Bergomi forward variance models
 - [ ] [expert] Local-stochastic volatility with leverage function (particle method of Guyon and Henry-Labordère)
 - [ ] [expert] Rough volatility (rough Bergomi, hybrid scheme): the ATM skew power law
