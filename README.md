@@ -24,6 +24,7 @@ Each module answers a concrete trading question with a measured result and the t
 | 4 (adv) | Advanced Monte Carlo | Heston QE vs Euler on SPX parameters, Longstaff-Schwartz with dual bounds, importance sampling (up to 94x fewer paths), Higham repair ([doc](docs/15_monte_carlo_advanced.md)) |
 | 7-9 | SPX surface | four expiries, spot-free implied dividends (1.0-1.7%), SVI arbitrage across strikes and maturities, SSVI, ATM skew ∝ T^-0.42 (H ≈ 0.08), joint Heston/Bates fail the short end ([doc](docs/16_spx_volatility_surface.md)) |
 | 13 | Volatility strategies | VIX rebuilt from the chain (24.44 vs 24.61), variance 4-5 pts over ATM, short variance 2004-2026 (skew −4.9), tail hedge cost, deflated Sharpe ([doc](docs/17_volatility_strategies.md)) |
+| 14-15 | Exotics and structured products | local vol (SSVI), Heston, Bates on the same SPX surface: autocall coupon 7.1% to 9.1%, cliquet 2.2x apart between smile models, 60% knock-in ≈ 9.5% vs 0.7% under flat vol ([doc](docs/18_exotics_and_structured_products_across_models.md)) |
 | 17 | Engineering and validation | in progress |
 | 1 | Closed forms | Black-Scholes-Merton, Black-76, Bachelier and 15 Greeks done ([doc](docs/01_black_family.md)) |
 
