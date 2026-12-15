@@ -25,8 +25,25 @@ Each module answers a concrete trading question with a measured result and the t
 | 7-9 | SPX surface | four expiries, spot-free implied dividends (1.0-1.7%), SVI arbitrage across strikes and maturities, SSVI, ATM skew ∝ T^-0.42 (H ≈ 0.08), joint Heston/Bates fail the short end ([doc](docs/16_spx_volatility_surface.md)) |
 | 13 | Volatility strategies | VIX rebuilt from the chain (24.44 vs 24.61), variance 4-5 pts over ATM, short variance 2004-2026 (skew −4.9), tail hedge cost, deflated Sharpe ([doc](docs/17_volatility_strategies.md)) |
 | 14-15 | Exotics and structured products | local vol (SSVI), Heston, Bates on the same SPX surface: autocall coupon 7.1% to 9.1%, cliquet 2.2x apart between smile models, 60% knock-in ≈ 9.5% vs 0.7% under flat vol ([doc](docs/18_exotics_and_structured_products_across_models.md)) |
-| 17 | Engineering and validation | in progress |
 | 1 | Closed forms | Black-Scholes-Merton, Black-76, Bachelier and 15 Greeks done ([doc](docs/01_black_family.md)) |
+| 17 | Engineering and validation | 929 tests on Python 3.10 and 3.12 in CI; every module mutation-checked (a deliberately broken formula must fail a test) |
+
+## What the data said (SPX and VIX, 2004 to 14 December 2026)
+
+1. The VIX can be rebuilt from the January 2027 SPX chain: 24.44 against 24.61 published. A variance swap trades 4 to 5 vol points above ATM vol ([doc 17](docs/17_volatility_strategies.md)).
+2. Implied dividends come out of two expiries without the spot: 1.0% to 1.7% a year ([doc 16](docs/16_spx_volatility_surface.md)).
+3. The market prices a fall below 80% of the forward by March 2027 at 5.1%, against 1.4% for a lognormal ([doc 4](docs/04_svi_and_risk_neutral_density.md)).
+4. The ATM skew decays like T^-0.42 across four expiries, the rough-volatility signature, and Heston calibrated to all four misses the one-month skew by 4 vol points ([doc 16](docs/16_spx_volatility_surface.md)).
+5. Implied vol exceeded realized vol by 3.5 points on average, on 84% of days ([doc 7](docs/07_realized_vol_and_variance_risk_premium.md)). Selling one-month variance at the VIX won 82% of months with a skew of −4.9 ([doc 17](docs/17_volatility_strategies.md)). Buying straddles and scalping gamma lost 19% of the premium per month ([doc 9](docs/09_hedging.md)).
+6. A delta-hedged dealer book of SPX options would have lost $26.2M on 16 March 2020, and a delta-gamma VaR understates its risk by a factor of 7.6 ([doc 8](docs/08_book_risk_and_stress.md)).
+7. The mean-variance Kelly rule sizes a short straddle at 40x notional; September 2008 wipes out anything above 10.8x ([doc 11](docs/11_trading_intuition.md)).
+8. An ATM SPX digital is worth 59.2% with the skew and 47.4% without it ([doc 14](docs/14_closed_form_exotics.md)).
+9. Same surface, four models: a one-year autocall pays 3.8% under flat vol and 7.1% to 9.1% under smile models; a cliquet varies by a factor of five ([doc 18](docs/18_exotics_and_structured_products_across_models.md)).
+10. Checking arbitrage only where quotes exist is not enough: the SVI fits are arbitrageable in their wings, which a forward Dupire PDE exposed ([doc 12](docs/12_pde_methods.md)).
+
+## Reading order
+
+Pricing foundations: docs 1, 2, 3, 5, 6, 12, 13, 14, 15. Volatility: docs 4, 7, 16. Trading: docs 8, 9, 10, 11, 17. Products: doc 18.
 
 ## Repository layout
 
