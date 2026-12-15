@@ -1,0 +1,133 @@
+{
+  "setup": {
+    "spot": 6988.5,
+    "rate": 0.05115604804781231,
+    "dividend_yield": 0.008151749352268332,
+    "maturity": 1.0082191780821919,
+    "atm_vol_1y": 0.19652095995952004,
+    "paths": 60000,
+    "steps": 264,
+    "simulation_seconds": 4.561120709000534,
+    "issuer_funding_spread": 0.005,
+    "issue_price": 0.98
+  },
+  "vanilla_check_vol_error_pts_vs_ssvi_1y": {
+    "Black (flat 1y ATM vol)": {
+      "0.8": -8.704277486613634,
+      "1.0": -1.664507487980846,
+      "1.1": 1.6766041449182034
+    },
+    "Local vol (SSVI)": {
+      "0.8": -0.042281931421839225,
+      "1.0": -0.027580038911032,
+      "1.1": -0.006067000190118632
+    },
+    "Heston": {
+      "0.8": -0.5553333157336415,
+      "1.0": -0.16279732604142227,
+      "1.1": 0.17573870556638616
+    },
+    "Bates": {
+      "0.8": -0.4401300537037134,
+      "1.0": -0.5306644925106907,
+      "1.1": 0.05621529619250221
+    }
+  },
+  "products": {
+    "Black (flat 1y ATM vol)": {
+      "down_and_out_put_100_80_pct_spot": 1.8521626179697939,
+      "one_touch_down_80_pct": 19.723585615781932,
+      "forward_start_atm_call_jun_to_dec_pct": 6.3905495696728805,
+      "cliquet_monthly_cap2_floor0_pct": 0.6581312373655392,
+      "autocall_quarterly_coupon_pa": 0.038335743099748174,
+      "autocall_expected_life_years": 0.5291176255707764,
+      "autocall_prob_capital_loss": 0.0036666666666666666,
+      "brc_60_coupon_pa": 0.03917555363628661,
+      "brc_prob_knock_in": 0.0065,
+      "capital_protected_participation": 0.354850931180413
+    },
+    "Local vol (SSVI)": {
+      "down_and_out_put_100_80_pct_spot": 0.6209961940240712,
+      "one_touch_down_80_pct": 26.748272513937692,
+      "forward_start_atm_call_jun_to_dec_pct": 6.896975066441362,
+      "cliquet_monthly_cap2_floor0_pct": 1.5620377662790124,
+      "autocall_quarterly_coupon_pa": 0.09067227047390945,
+      "autocall_expected_life_years": 0.43949114155251157,
+      "autocall_prob_capital_loss": 0.04045,
+      "brc_60_coupon_pa": 0.07423290938650128,
+      "brc_prob_knock_in": 0.09486666666666667,
+      "capital_protected_participation": 0.33389904818883887
+    },
+    "Heston": {
+      "down_and_out_put_100_80_pct_spot": 0.49989720886719563,
+      "one_touch_down_80_pct": 27.481297087714147,
+      "forward_start_atm_call_jun_to_dec_pct": 6.473307690548393,
+      "cliquet_monthly_cap2_floor0_pct": 3.4022136499447075,
+      "autocall_quarterly_coupon_pa": 0.07079759842311457,
+      "autocall_expected_life_years": 0.4388442009132421,
+      "autocall_prob_capital_loss": 0.028516666666666666,
+      "brc_60_coupon_pa": 0.07433004411614556,
+      "brc_prob_knock_in": 0.09468333333333333,
+      "capital_protected_participation": 0.33553757327049644
+    },
+    "Bates": {
+      "down_and_out_put_100_80_pct_spot": 0.6167952318109622,
+      "one_touch_down_80_pct": 25.754018880392092,
+      "forward_start_atm_call_jun_to_dec_pct": 6.441840006839704,
+      "cliquet_monthly_cap2_floor0_pct": 2.984824933441925,
+      "autocall_quarterly_coupon_pa": 0.07774963114469104,
+      "autocall_expected_life_years": 0.44433899543379,
+      "autocall_prob_capital_loss": 0.03065,
+      "brc_60_coupon_pa": 0.07466227707386326,
+      "brc_prob_knock_in": 0.09408333333333334,
+      "capital_protected_participation": 0.3400760321841586
+    }
+  },
+  "model_dispersion": {
+    "down_and_out_put_100_80_pct_spot": {
+      "min": 0.49989720886719563,
+      "max": 1.8521626179697939
+    },
+    "one_touch_down_80_pct": {
+      "min": 19.723585615781932,
+      "max": 27.481297087714147
+    },
+    "forward_start_atm_call_jun_to_dec_pct": {
+      "min": 6.3905495696728805,
+      "max": 6.896975066441362
+    },
+    "cliquet_monthly_cap2_floor0_pct": {
+      "min": 0.6581312373655392,
+      "max": 3.4022136499447075
+    },
+    "autocall_quarterly_coupon_pa": {
+      "min": 0.038335743099748174,
+      "max": 0.09067227047390945
+    },
+    "autocall_expected_life_years": {
+      "min": 0.4388442009132421,
+      "max": 0.5291176255707764
+    },
+    "autocall_prob_capital_loss": {
+      "min": 0.0036666666666666666,
+      "max": 0.04045
+    },
+    "brc_60_coupon_pa": {
+      "min": 0.03917555363628661,
+      "max": 0.07466227707386326
+    },
+    "brc_prob_knock_in": {
+      "min": 0.0065,
+      "max": 0.09486666666666667
+    },
+    "capital_protected_participation": {
+      "min": 0.33389904818883887,
+      "max": 0.354850931180413
+    }
+  },
+  "autocall_note_value_change_pct_black": {
+    "vol +1pt": -0.0835874567750472,
+    "dividend yield +0.5%": -0.042481275304295796,
+    "rate +0.5%": -0.2112293900551565
+  }
+}

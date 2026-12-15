@@ -241,23 +241,26 @@ This is where views are formed: is volatility rich or cheap, is skew too steep, 
 
 ## Part 14. Exotic options
 
-- [ ] [core] Barriers (single, double, partial, window), touch and no-touch, digitals with call-spread overhedge
-- [ ] [core] Asian options, lookbacks
-- [ ] [adv] Forward-start options, cliquets and ratchets (forward smile sensitivity)
-- [ ] [adv] Compound and chooser options
+- [x] [core] Barriers (single, double), touch and no-touch, under flat, local and stochastic vol
+- [ ] [core] Partial and window barriers, digitals with call-spread overhedge
+- [x] [core] Asian options, lookbacks
+- [x] [adv] Forward-start options, cliquets and ratchets (forward smile sensitivity)
+- [x] [adv] Compound and chooser options
 - [ ] [adv] Multi-asset: best-of, worst-of, rainbow, basket, spread, outperformance, quanto
 - [ ] [adv] Options on realized variance and volatility
-- [ ] [adv] Pricing reserves: barrier shift, overhedge, model reserves (local vs stochastic vol prices)
+- [x] [adv] Model reserves: local vs stochastic vol prices
+- [ ] [adv] Pricing reserves: barrier shift, overhedge
 
 **Observe:** barrier price under flat vol vs local vol vs Heston; Greeks of barriers near the barrier; cliquet price sensitivity to the forward smile; worst-of sensitivity to correlation.
 
 ## Part 15. Structured products and hybrids
 
-- [ ] [core] Capital protected notes, reverse convertibles, barrier reverse convertibles
-- [ ] [core] Autocallables: phoenix, memory coupon, snowball, step-down barriers
+- [x] [core] Capital protected notes, reverse convertibles, barrier reverse convertibles
+- [x] [core] Autocallables: memory coupon (snowball)
+- [ ] [core] Autocallables: phoenix, step-down barriers
 - [ ] [adv] Worst-of autocallables (correlation risk)
 - [ ] [adv] Accumulators and decumulators; range accruals; CPPI
-- [ ] [core] Issuer funding spread, margin, solving the free parameter at par
+- [x] [core] Issuer funding spread, margin, solving the free parameter at par
 - [ ] [adv] Risk retained by the issuer: correlation, skew, dividends, vega sign flip near the autocall barrier, gap risk; how desks recycle that risk
 - [ ] [adv] Convertible bonds (Tsiveriotis-Fernandes): equity-credit hybrids
 - [ ] [adv] Basics of counterparty and funding adjustments (CVA, FVA) on equity derivatives
