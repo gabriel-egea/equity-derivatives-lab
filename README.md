@@ -32,6 +32,7 @@ Each module answers a concrete trading question with a measured result and the t
 | 7 | Surface construction methods | SABR (Hagan, Obloj), vanna-volga, delta polynomials, eSSVI, Fengler repair of 266 raw-quote arbitrages inside the spread, butterfly-free SVI, Lee tails ([doc](docs/23_surface_construction_methods.md)) |
 | 9 | Local vol, SABR dynamics, Kou | Dupire LV from arbitrage-free SVI, Andreasen-Huge fit to 0.01-0.06 vol pts in 0.08 s, SABR formula vs model, normal SABR, skew-stickiness ratio 1.5 from 20 years of VIX, Kou vs Merton ([doc](docs/24_local_vol_sabr_dynamics_kou.md)) |
 | 9 | Rough Bergomi, Bergomi 2F, LSV, forward smile | rough Bergomi picks H = 0.1 and matches the SPX skew power law (−0.39 vs −0.41); forward skew 4.4 pts under local vol vs 7.9-8.7 under stochastic vol; Heston κ at its bounds 27% of days over 16 years ([doc](docs/25_rough_bergomi_lsv_forward_smile.md)) |
+| 3-5 | Expert numerics | Brennan-Schwartz and Ikonen-Toivanen American solvers, Heston ADI (Douglas, CS, MCS, HV) at 10⁻⁴ in 1 s, Broadie-Kaya exact simulation with Bessel branch tracking, AAD giving 15 Greeks for 2.4 prices, fractional FFT 750× more accurate than FFT at N = 256 ([doc](docs/26_expert_numerics.md)) |
 | 1 | Closed forms | Black-Scholes-Merton, Black-76, Bachelier and 15 Greeks done ([doc](docs/01_black_family.md)) |
 | 17 | Engineering and validation | 929 tests on Python 3.10 and 3.12 in CI; every module mutation-checked (a deliberately broken formula must fail a test) |
 

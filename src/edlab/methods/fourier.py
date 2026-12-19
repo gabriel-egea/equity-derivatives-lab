@@ -118,3 +118,26 @@ def fft_price(phi, F, K, T, df=1.0, **kw):
 
 def cf_kou(vol, lam, p, eta1, eta2, T):
     return _levy(lambda u: -0.5 * vol ** 2 * u ** 2 + lam * (p * eta1 / (eta1 - 1j * u) + (1 - p) * eta2 / (eta2 + 1j * u) - 1.0), T)
+
+
+def frft(x, a):
+    x = np.asarray(x, complex)
+    n = len(x)
+    j = np.arange(n)
+    w = np.exp(-1j * np.pi * a * j * j)
+    y = np.concatenate([x * w, np.zeros(n)])
+    kernel = np.concatenate([np.exp(1j * np.pi * a * j * j), np.zeros(1), np.exp(1j * np.pi * a * (n - np.arange(1, n)) ** 2)])
+    conv = np.fft.ifft(np.fft.fft(y) * np.fft.fft(kernel))
+    return w * conv[:n]
+
+
+def carr_madan_frft(phi, F, T, df=1.0, alpha=1.5, N=256, eta=0.25, k_min=-0.5, k_max=0.3):
+    lam = (k_max - k_min) / (N - 1)
+    v = np.arange(N) * eta
+    k = k_min + lam * np.arange(N)
+    psi = df * phi(v - (alpha + 1.0) * 1j) / (alpha ** 2 + alpha - v ** 2 + 1j * (2.0 * alpha + 1.0) * v)
+    simpson = (3.0 + (-1.0) ** (np.arange(N) + 1)) / 3.0
+    simpson[0] = 1.0 / 3.0
+    x = np.exp(-1j * k_min * v) * psi * eta * simpson
+    calls = np.real(frft(x, eta * lam / (2 * np.pi))) * np.exp(-alpha * k) / np.pi
+    return F * np.exp(k), F * calls
