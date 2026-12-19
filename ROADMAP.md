@@ -159,16 +159,16 @@ This is where views are formed: is volatility rich or cheap, is skew too steep, 
 - [x] [adv] Dupire local volatility from an arbitrage-free SVI surface; pricing under local vol by PDE and Monte Carlo
 - [x] [expert] Andreasen-Huge local vol calibration
 - [x] [adv] Heston: calibration with COS across expiries, Feller condition
-- [ ] [adv] Heston: parameter stability over time (needs a chain history)
+- [x] [adv] Heston: parameter stability over time (variance part on 16 years of VIX term structure; full smile needs a chain history)
 - [x] [adv] Bates and SVJ (stochastic vol with jumps), single-expiry calibration
 - [x] [adv] SABR dynamics vs SABR as a smile formula; normal SABR
 - [x] [adv] Merton jump diffusion; Variance Gamma, NIG, CGMY
 - [x] [adv] Kou double-exponential jumps
-- [ ] [expert] Bergomi forward variance models
-- [ ] [expert] Local-stochastic volatility with leverage function (particle method of Guyon and Henry-Labordère)
+- [x] [expert] Bergomi forward variance models
+- [x] [expert] Local-stochastic volatility with leverage function (particle method of Guyon and Henry-Labordère)
 - [x] [expert] The ATM skew power law measured on the SPX (T^-0.42)
-- [ ] [expert] Rough volatility (rough Bergomi, hybrid scheme)
-- [ ] [adv] Forward smile under each model
+- [x] [expert] Rough volatility (rough Bergomi, hybrid scheme)
+- [x] [adv] Forward smile under each model
 
 **Observe:** each model calibrated to the same vanillas; dispersion of exotic prices across models (model risk); forward smile flattening under local vol; short-maturity skew under diffusions vs jumps vs rough vol.
 
