@@ -12,16 +12,16 @@ Levels: **[core]** what every trader is expected to master, **[adv]** what a des
 
 A trader reads the forward, the dividends and the borrow out of the options before looking at volatility. Errors here contaminate everything downstream.
 
-- [ ] [core] Day count conventions (ACT/365, ACT/360), business-day calendars, exchange holidays
-- [ ] [core] Contract specifications: multiplier, exercise style, cash vs physical settlement, AM vs PM settlement, standard monthlies, weeklies, 0DTE
-- [ ] [adv] Volatility time vs calendar time: weighting weekends, holidays and event days in the variance clock
-- [ ] [core] Discount curves: OIS bootstrapping (SOFR, €STR), discount factor interpolation
-- [ ] [core] Dividends: discrete cash vs proportional vs continuous yield, ex-dates, dividend forecasts
+- [x] [core] Day count conventions (ACT/365, ACT/360), business-day calendars, exchange holidays
+- [x] [core] Contract specifications: multiplier, exercise style, cash vs physical settlement, AM vs PM settlement, standard monthlies, weeklies, 0DTE
+- [x] [adv] Volatility time vs calendar time: weighting weekends, holidays and event days in the variance clock
+- [x] [core] Discount curves: OIS bootstrapping (SOFR, €STR), discount factor interpolation
+- [x] [core] Dividends: discrete cash vs proportional vs continuous yield, ex-dates, dividend forecasts
 - [x] [adv] Implied forward from put-call parity across strikes, implied dividends (spot-free, from two expiries), implied borrow rate
 - [x] [adv] Box spreads and the implied financing rate; conversions and reversals
-- [ ] [adv] Hard-to-borrow names: how borrow cost distorts put-call parity and American early exercise
-- [ ] [core] Data pipeline: option chain ingestion, cleaning (zero bids, crossed or stale quotes, outliers), mid vs microprice, storage in Parquet
-- [ ] [core] Daily snapshot collector to build our own history of option chains
+- [x] [adv] Hard-to-borrow names: how borrow cost distorts put-call parity and American early exercise
+- [x] [core] Data pipeline: option chain ingestion, cleaning (zero bids, crossed or stale quotes, outliers), mid vs microprice, storage in Parquet
+- [x] [core] Daily snapshot collector to build our own history of option chains
 
 **Observe:** implied forward vs spot-carry forward; implied dividends vs announced dividends; dispersion of implied borrow across strikes; how much a stale quote moves a fitted smile.
 

@@ -1,0 +1,233 @@
+{
+  "calendar_vs_spx_history": {
+    "data_days": 5774,
+    "calendar_days": 5774,
+    "calendar_days_missing_from_data": [],
+    "data_days_not_in_calendar": [],
+    "monthly_expiries_2027": {
+      "2027-01": "2027-01-15",
+      "2027-03": "2027-03-19",
+      "2027-06": "2027-06-17",
+      "2027-12": "2027-12-17"
+    }
+  },
+  "weekend_effect": {
+    "one_day_gap_daily_vol_pct": 18.293451513221612,
+    "3_day_gap_variance_ratio": 1.3091297266379673,
+    "3_day_gap_count": 1041,
+    "4_day_gap_variance_ratio": 0.9406462817697141,
+    "4_day_gap_count": 155,
+    "implied_weight_per_non_trading_day": 0.15456486331898367
+  },
+  "variance_clock": {
+    "weekend_variance_time": [
+      {
+        "clock": "calendar time",
+        "variance_time_years": 0.00821917808219178
+      },
+      {
+        "clock": "business days only",
+        "variance_time_years": 0.003968253968253968
+      },
+      {
+        "clock": "measured weekend weight 0.15",
+        "variance_time_years": 0.005194959232690347
+      }
+    ],
+    "atm_straddle_half_one_week_spx": {
+      "calendar": {
+        "share_of_variance_left_on_monday": 0.5,
+        "friday_straddle": 139.1221398050752,
+        "monday_straddle_same_spot": 98.37555870563966,
+        "weekend_decay": 40.74658109943553,
+        "monday_quoted_calendar_vol": 0.2
+      },
+      "business days only": {
+        "share_of_variance_left_on_monday": 0.75,
+        "friday_straddle": 139.1221398050752,
+        "monday_straddle_same_spot": 120.47753528570107,
+        "weekend_decay": 18.644604519374127,
+        "monday_quoted_calendar_vol": 0.24494897427831783
+      },
+      "measured weekend weight": {
+        "share_of_variance_left_on_monday": 0.6961962601067094,
+        "friday_straddle": 139.1221398050752,
+        "monday_straddle_same_spot": 116.07684712052998,
+        "weekend_decay": 23.045292684545217,
+        "monday_quoted_calendar_vol": 0.23599936611893
+      }
+    }
+  },
+  "discount_curve_from_parity": {
+    "pillars": [
+      {
+        "years": 0.08767123287671233,
+        "discount": 0.996013938174215,
+        "zero_rate": 0.04555687439977424
+      },
+      {
+        "years": 0.2602739726027397,
+        "discount": 0.9876262624014448,
+        "zero_rate": 0.04783778261090547
+      },
+      {
+        "years": 0.5068493150684932,
+        "discount": 0.9748278922479878,
+        "zero_rate": 0.05029965234098079
+      },
+      {
+        "years": 1.0082191780821919,
+        "discount": 0.9497309844836321,
+        "zero_rate": 0.05115604804781231
+      }
+    ],
+    "zero_rates_on_grid": {
+      "0.1": 0.045980918000670085,
+      "0.25": 0.04779017069782247,
+      "0.5": 0.05026405452905433,
+      "0.75": 0.050857975245092675,
+      "1.0": 0.05114893225146091
+    },
+    "forward_rates": [
+      {
+        "from": 0.08767123287671233,
+        "to": 0.2602739726027397,
+        "rate": 0.04899633916259099
+      },
+      {
+        "from": 0.2602739726027397,
+        "to": 0.5068493150684932,
+        "rate": 0.05289829261161608
+      },
+      {
+        "from": 0.5068493150684932,
+        "to": 1.0082191780821919,
+        "rate": 0.0520218032705656
+      }
+    ],
+    "spread_to_sofr_bp_1y": 120.48932251460906
+  },
+  "dividends": {
+    "spy_price_20261214": 697.43,
+    "spy_trailing_12m_dividends": 7.583,
+    "spy_trailing_yield": 0.01087277576244211,
+    "spy_ex_dates_last_year": [
+      20251219,
+      20260320,
+      20260618,
+      20260918
+    ],
+    "spy_yield_range_2004_2026": [
+      0.00840488472123799,
+      0.039950080751725146
+    ],
+    "option_implied_forward_dividend_yields_spx": [
+      {
+        "from": "15 Jan 2027",
+        "to": "19 Mar 2027",
+        "forward_rate": 0.04899633916259099,
+        "carry": 0.03209242904768477,
+        "dividend_yield": 0.016903910114906218
+      },
+      {
+        "from": "19 Mar 2027",
+        "to": "17 Jun 2027",
+        "forward_rate": 0.05289829261161608,
+        "carry": 0.04283472516708055,
+        "dividend_yield": 0.010063567444535529
+      },
+      {
+        "from": "17 Jun 2027",
+        "to": "17 Dec 2027",
+        "forward_rate": 0.0520218032705656,
+        "carry": 0.04057524321128788,
+        "dividend_yield": 0.011446560059277723
+      }
+    ],
+    "spy_expense_ratio_note": "SPY pays index dividends minus about 0.09% of fees"
+  },
+  "chain_cleaning": {
+    "spx_20261214_exp20270115.csv": {
+      "quotes": 651,
+      "zero_bid": 40,
+      "crossed": 0,
+      "wide": 61,
+      "stale": 169,
+      "parity_outlier": 0,
+      "kept": 381
+    },
+    "spx_20261214_exp20270319.csv": {
+      "quotes": 604,
+      "zero_bid": 184,
+      "crossed": 0,
+      "wide": 2,
+      "stale": 110,
+      "parity_outlier": 0,
+      "kept": 308
+    },
+    "spx_20261214_exp20270617.csv": {
+      "quotes": 451,
+      "zero_bid": 8,
+      "crossed": 0,
+      "wide": 12,
+      "stale": 128,
+      "parity_outlier": 0,
+      "kept": 303
+    },
+    "spx_20261214_exp20271217.csv": {
+      "quotes": 376,
+      "zero_bid": 8,
+      "crossed": 1,
+      "wide": 2,
+      "stale": 73,
+      "parity_outlier": 0,
+      "kept": 292
+    }
+  },
+  "hard_to_borrow": [
+    {
+      "borrow_rate": 0.0,
+      "forward": 102.27550341644461,
+      "european_call": 9.512236711701355,
+      "american_call": 9.512005318950745,
+      "call_early_exercise_premium": -0.00023139275061012654,
+      "european_put": 7.287360431034991,
+      "american_put": 7.487588969436251,
+      "put_early_exercise_premium": 0.20022853840125965,
+      "parity_c_minus_p": 2.224876280666364
+    },
+    {
+      "borrow_rate": 0.05,
+      "forward": 99.75031223974601,
+      "european_call": 8.12726078376039,
+      "american_call": 8.182351705199816,
+      "call_early_exercise_premium": 0.055090921439425955,
+      "european_put": 8.371393300260761,
+      "american_put": 8.393552362995871,
+      "put_early_exercise_premium": 0.022159062735109814,
+      "parity_c_minus_p": -0.24413251650037182
+    },
+    {
+      "borrow_rate": 0.2,
+      "forward": 92.54270243966369,
+      "european_call": 4.827935588772998,
+      "american_call": 5.70829382755167,
+      "call_early_exercise_premium": 0.8803582387786717,
+      "european_put": 12.11931750451068,
+      "american_put": 12.119084265551248,
+      "put_early_exercise_premium": -0.0002332389594315032,
+      "parity_c_minus_p": -7.291381915737681
+    },
+    {
+      "borrow_rate": 0.5,
+      "forward": 79.65224214974918,
+      "european_call": 1.3360830458256598,
+      "american_call": 3.2208189688923055,
+      "call_early_exercise_premium": 1.8847359230666456,
+      "european_put": 21.231128458018823,
+      "american_put": 21.230892103779272,
+      "put_early_exercise_premium": -0.00023635423955070678,
+      "parity_c_minus_p": -19.895045412193163
+    }
+  ]
+}
