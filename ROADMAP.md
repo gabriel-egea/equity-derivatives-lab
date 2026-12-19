@@ -113,17 +113,17 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 - [x] [core] From raw chains to clean per-expiry smiles
 - [x] [adv] SVI raw parameterization (natural and jump-wings still to do)
 - [x] [adv] SSVI: arbitrage-free surface by construction (Gatheral-Jacquier conditions)
-- [ ] [adv] eSSVI (ρ depending on θ)
-- [ ] [adv] SABR (Hagan expansion, Obloj correction)
-- [ ] [adv] Polynomial-in-delta fits; vanna-volga construction
-- [ ] [expert] Arbitrage-free smoothing of call prices by quadratic programming (Fengler)
+- [x] [adv] eSSVI (ρ depending on θ)
+- [x] [adv] SABR (Hagan expansion, Obloj correction)
+- [x] [adv] Polynomial-in-delta fits; vanna-volga construction
+- [x] [expert] Arbitrage-free smoothing of call prices by quadratic programming (Fengler)
 - [x] [core] Static arbitrage checks: calendar (total variance increasing in maturity), butterfly (Durrleman condition), vertical spreads
-- [ ] [adv] Arbitrage repair of a fitted surface
-- [ ] [core] Interpolation in total variance across maturities; event-weighted time
-- [ ] [adv] Wing extrapolation: Lee moment formula, Benaim-Friz tail asymptotics
-- [ ] [adv] Arbitrage-free SVI wings: fit constrained by g ≥ 0 on a wide log-moneyness axis (the current fit fails beyond 2x the forward, see doc 12)
+- [x] [adv] Arbitrage repair of a fitted surface
+- [x] [core] Interpolation in total variance across maturities; event-weighted time
+- [x] [adv] Wing extrapolation: Lee moment formula, Benaim-Friz tail asymptotics
+- [x] [adv] Arbitrage-free SVI wings: fit constrained by g ≥ 0 on a wide log-moneyness axis (the current fit fails beyond 2x the forward, see doc 12)
 - [x] [core] Risk-neutral density (Breeden-Litzenberger)
-- [ ] [adv] Risk-neutral moments: model-free implied variance, skewness and kurtosis (Bakshi-Kapadia-Madan)
+- [x] [adv] Risk-neutral moments: model-free implied variance, skewness and kurtosis (Bakshi-Kapadia-Madan)
 - [x] [adv] Replicating the VIX calculation from an SPX chain
 - [x] [core] Fit diagnostics: residuals in vol and in vega-scaled price, share of fitted vols inside the bid-ask
 
