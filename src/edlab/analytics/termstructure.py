@@ -33,3 +33,14 @@ def episodes(mask):
         else:
             i += 1
     return np.array(starts, dtype=int), np.array(lengths, dtype=int)
+
+
+
+def state_pca(levels, standardize=True, n_components=3):
+    X = np.asarray(levels, float)
+    Xc = X - X.mean(axis=0)
+    if standardize:
+        Xc = Xc / X.std(axis=0, ddof=1)
+    out = pca(Xc, n_components)
+    out["scores"] = Xc @ out["loadings"]
+    return out
