@@ -37,9 +37,9 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 - [x] [core] Geometric Asian closed form; arithmetic Asian approximation (Levy)
 - [x] [adv] Basket options by moment matching
 - [x] [adv] American approximations: Barone-Adesi-Whaley, Bjerksund-Stensland 2002
-- [ ] [adv] American approximation: Ju-Zhong
-- [ ] [expert] American options by integral equation (Andersen-Lake-Offengelden fast method)
-- [ ] [adv] Discrete dividends in Black-Scholes: escrowed dividend model and its bias, Haug-Haug-Lewis corrections
+- [x] [adv] American approximation: Ju-Zhong (superseded by the exact ALO method, doc 21)
+- [x] [expert] American options by integral equation (Andersen-Lake-Offengelden fast method)
+- [x] [adv] Discrete dividends in Black-Scholes: escrowed dividend model and its bias, Haug-Haug-Lewis corrections
 - [x] [core] Analytic Greeks of order 1 and 2 (delta, gamma, vega, theta, rho, vanna, volga, charm)
 - [x] [adv] Order 3 and dual Greeks (speed, color, zomma, ultima, dual delta, dual gamma)
 
@@ -51,8 +51,8 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 - [x] [adv] Jarrow-Rudd, Tian, Leisen-Reimer (no oscillation, order 2)
 - [x] [adv] Trinomial trees (Boyle, Kamrad-Ritchken)
 - [x] [adv] Convergence acceleration: Richardson extrapolation, Black-Scholes at the penultimate step (BBS)
-- [ ] [adv] Discrete cash dividends in trees (non-recombining fix)
-- [ ] [expert] Implied trees (Derman-Kani), adaptive mesh near the strike (Figlewski-Gao)
+- [x] [adv] Discrete cash dividends in trees (non-recombining fix)
+- [x] [expert] Implied trees (Derman-Kani-Chriss trinomial), adaptive mesh near the strike (Figlewski-Gao)
 - [x] [core] Greeks from the tree nodes
 
 **Observe:** convergence order of each tree; oscillation with N; early exercise boundary of an American put; dividend-driven early exercise of an American call.

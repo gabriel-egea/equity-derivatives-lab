@@ -27,6 +27,7 @@ Each module answers a concrete trading question with a measured result and the t
 | 14-15 | Exotics and structured products | local vol (SSVI), Heston, Bates on the same SPX surface: autocall coupon 7.1% to 9.1%, cliquet 2.2x apart between smile models, 60% knock-in ≈ 9.5% vs 0.7% under flat vol ([doc](docs/18_exotics_and_structured_products_across_models.md)) |
 | 8 (adv) | Term structure, skew, vol of vol | VIX curve inverted 7.7% of days, one factor explains 95% of curve moves, implied skewness −2.8 vs realized −1.7, EGARCH beats GARCH, 13% of variance overnight ([doc](docs/19_term_structure_skew_vol_of_vol.md)) |
 | 0 (adv) | Market infrastructure | NYSE calendar matches all 5,774 SPX trading days since 2004, weekend weighs 0.15 day per day in the variance clock, parity curve and dividends, borrow, chain cleaning, snapshot collector ([doc](docs/20_market_infrastructure.md)) |
+| 1-2 (adv) | Dividends and American methods | escrowed model misprices a 1y SPY call by $0.34, exercise SPY Jan calls ≤ 625 before the 18 Dec ex-date, ALO exact to 10⁻⁵ in 15 ms, implied trees fail on the SPX skew ([doc](docs/21_dividends_and_american_methods.md)) |
 | 1 | Closed forms | Black-Scholes-Merton, Black-76, Bachelier and 15 Greeks done ([doc](docs/01_black_family.md)) |
 | 17 | Engineering and validation | 929 tests on Python 3.10 and 3.12 in CI; every module mutation-checked (a deliberately broken formula must fail a test) |
 
