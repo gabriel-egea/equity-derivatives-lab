@@ -55,16 +55,22 @@ class ALOBoundary:
         dm_full, dp_full = _d(tau, Bt / K, r, q, vol, -1), _d(tau, Bt / K, r, q, vol, 1)
         dm, dp = _d(t, x, r, q, vol, -1), _d(t, x, r, q, vol, 1)
         er, eq = np.exp(r * u), np.exp(q * u)
+        NA = Phi(dm_full) + r * np.sum(jac * er * Phi(dm), axis=1, keepdims=True)
+        DA = Phi(dp_full) + q * np.sum(jac * eq * Phi(dp), axis=1, keepdims=True)
         if scheme == "A":
-            Nn = Phi(dm_full) + r * np.sum(jac * er * Phi(dm), axis=1, keepdims=True)
-            Dd = Phi(dp_full) + q * np.sum(jac * eq * Phi(dp), axis=1, keepdims=True)
+            Nn, Dd = NA, DA
         else:
             st = vol * np.sqrt(np.maximum(t, 1e-300))
             Nn = norm.pdf(dm_full) / (vol * np.sqrt(tau)) + r * np.sum(jac * er * norm.pdf(dm) / st, axis=1, keepdims=True)
             Dd = norm.pdf(dp_full) / (vol * np.sqrt(tau)) + Phi(dp_full) + q * np.sum(jac * eq * (Phi(dp) + norm.pdf(dp) / st), axis=1, keepdims=True)
         new = self.B.copy()
         new[0] = K * min(1.0, r / q) if q > 0 else K
-        new[1:] = (K * np.exp(-(r - q) * tau) * Nn / Dd)[:, 0]
+        with np.errstate(divide="ignore", invalid="ignore"):
+            cand = (K * np.exp(-(r - q) * tau) * Nn / Dd)[:, 0]
+            alt = (K * np.exp(-(r - q) * tau) * NA / DA)[:, 0]
+        cand = np.where(np.isfinite(cand) & (cand > 0), cand, alt)
+        cap = K * min(1.0, r / q) if q > 0 else K
+        new[1:] = np.clip(np.where(np.isfinite(cand), cand, self.B[1:]), 1e-8 * K, cap)
         return new
 
 
@@ -80,7 +86,7 @@ def alo_put(S, K, T, r, vol, q=0.0, boundary=None, n_quad=64, **kw):
     prem = np.sum(ds * (r * K * np.exp(-r * s) * Phi(-_d(s, x, r, q, vol, -1)) - q * S * np.exp(-q * s) * Phi(-_d(s, x, r, q, vol, 1))))
     if S <= float(b(T)):
         return K - S, b
-    return euro + float(prem), b
+    return max(euro + float(prem), K - S, euro), b
 
 
 def alo_call(S, K, T, r, vol, q=0.0, **kw):
