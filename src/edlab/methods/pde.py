@@ -152,6 +152,7 @@ def black_scholes_pde(S0, K, T, r, vol, q=0.0, kind="call", american=False, n_sp
         return lo_val, hi_val
 
     obstacle = payoff if american else None
+    applied = set()
     prev = V
     tau = 0.0
     step = 0
@@ -167,8 +168,9 @@ def black_scholes_pde(S0, K, T, r, vol, q=0.0, kind="call", american=False, n_sp
             V = _solve_step(S, V, h, th, coef, boundary(tau + h), obstacle, american_method)
             tau += h
         step += 1
-        for td, D in divs:
-            if tau - dt < td <= tau + 1e-12:
+        for idx_div, (td, D) in enumerate(divs):
+            if idx_div not in applied and td <= tau + 1e-12:
+                applied.add(idx_div)
                 shifted = np.interp(np.maximum(S - D, S[0]), S, V)
                 V = np.maximum(shifted, payoff) if american else shifted
     price, delta, gamma = _greeks_at(S, V, S0)

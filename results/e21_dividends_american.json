@@ -1,0 +1,288 @@
+{
+  "spy_early_exercise_before_ex_dividend": {
+    "spy_close_17_dec_2026": 719.14,
+    "ex_dividend_18_dec_2026": 2.337,
+    "vol_assumed": 0.19,
+    "rows": [
+      {
+        "expiry": "15 Jan 2027",
+        "highest_strike_worth_exercising": 625.0,
+        "bound_from_interest_alone": 646.2123090300338,
+        "examples": [
+          {
+            "strike": 500.0,
+            "exercise_value": 219.14,
+            "hold_value_ex_dividend": 218.61122923131333
+          },
+          {
+            "strike": 600.0,
+            "exercise_value": 119.13999999999999,
+            "hold_value_ex_dividend": 118.97606052512246
+          },
+          {
+            "strike": 650.0,
+            "exercise_value": 69.13999999999999,
+            "hold_value_ex_dividend": 69.56297371944801
+          },
+          {
+            "strike": 680.0,
+            "exercise_value": 39.139999999999986,
+            "hold_value_ex_dividend": 42.07591990507328
+          },
+          {
+            "strike": 700.0,
+            "exercise_value": 19.139999999999986,
+            "hold_value_ex_dividend": 26.700453646501686
+          }
+        ]
+      },
+      {
+        "expiry": "19 Mar 2027",
+        "highest_strike_worth_exercising": null,
+        "bound_from_interest_alone": 204.49954274070654,
+        "examples": [
+          {
+            "strike": 500.0,
+            "exercise_value": 219.14,
+            "hold_value_ex_dividend": 222.51759035701653
+          },
+          {
+            "strike": 600.0,
+            "exercise_value": 119.13999999999999,
+            "hold_value_ex_dividend": 124.20870017496473
+          },
+          {
+            "strike": 650.0,
+            "exercise_value": 69.13999999999999,
+            "hold_value_ex_dividend": 78.2802260782162
+          },
+          {
+            "strike": 680.0,
+            "exercise_value": 39.139999999999986,
+            "hold_value_ex_dividend": 54.46743132727963
+          },
+          {
+            "strike": 700.0,
+            "exercise_value": 19.139999999999986,
+            "hold_value_ex_dividend": 41.00065410541914
+          }
+        ]
+      },
+      {
+        "expiry": "17 Jun 2027",
+        "highest_strike_worth_exercising": null,
+        "bound_from_interest_alone": 103.95452150323288,
+        "examples": [
+          {
+            "strike": 500.0,
+            "exercise_value": 219.14,
+            "hold_value_ex_dividend": 226.21966094208142
+          },
+          {
+            "strike": 600.0,
+            "exercise_value": 119.13999999999999,
+            "hold_value_ex_dividend": 131.115861607954
+          },
+          {
+            "strike": 650.0,
+            "exercise_value": 69.13999999999999,
+            "hold_value_ex_dividend": 88.9928035120016
+          },
+          {
+            "strike": 680.0,
+            "exercise_value": 39.139999999999986,
+            "hold_value_ex_dividend": 67.33743983362811
+          },
+          {
+            "strike": 700.0,
+            "exercise_value": 19.139999999999986,
+            "hold_value_ex_dividend": 54.77173367802093
+          }
+        ]
+      }
+    ]
+  },
+  "discrete_dividend_approximations_spy": [
+    {
+      "T": 0.25,
+      "strike_over_spot": 0.9,
+      "exact_pde": 81.00269857551365,
+      "escrowed": -0.03419341468044479,
+      "strike_adjusted": 0.00047620901192146903,
+      "bos_vandermark": 5.9354897246066685e-05,
+      "haug_haug_lewis": 3.643587677970572e-05
+    },
+    {
+      "T": 0.25,
+      "strike_over_spot": 1.0,
+      "exact_pde": 30.37677238598704,
+      "escrowed": -0.07001449152435768,
+      "strike_adjusted": 0.000858727958178207,
+      "bos_vandermark": 8.23993070753204e-06,
+      "haug_haug_lewis": 6.284259633559941e-06
+    },
+    {
+      "T": 0.25,
+      "strike_over_spot": 1.1,
+      "exact_pde": 7.047185884253939,
+      "escrowed": -0.046473689563116594,
+      "strike_adjusted": 0.0006004417953517915,
+      "bos_vandermark": 3.4974491399886176e-05,
+      "haug_haug_lewis": 5.9780623486993534e-05
+    },
+    {
+      "T": 1.0,
+      "strike_over_spot": 0.9,
+      "exact_pde": 110.408647151282,
+      "escrowed": -0.25935881071350764,
+      "strike_adjusted": 0.16744131765008774,
+      "bos_vandermark": 0.004605868697794335
+    },
+    {
+      "T": 1.0,
+      "strike_over_spot": 1.0,
+      "exact_pde": 66.51565700662931,
+      "escrowed": -0.33903963269473536,
+      "strike_adjusted": 0.21068240284002115,
+      "bos_vandermark": 0.001313498191763074
+    },
+    {
+      "T": 1.0,
+      "strike_over_spot": 1.1,
+      "exact_pde": 36.58828510178955,
+      "escrowed": -0.33220847647102403,
+      "strike_adjusted": 0.20005515960379938,
+      "bos_vandermark": -0.0027040046216697533
+    }
+  ],
+  "american_methods_spy_puts": [
+    {
+      "moneyness": 0.9,
+      "reference_pde_3000": 10.144922502143457,
+      "ALO": {
+        "error": 4.742740996022121e-05,
+        "ms": 21.703299999899173
+      },
+      "PDE 400": {
+        "error": -0.0013813675794995817,
+        "ms": 84.6158800000012
+      },
+      "LR tree 1001": {
+        "error": 0.0007574502730509636,
+        "ms": 30.73618999997052
+      },
+      "trinomial 200": {
+        "error": 0.01104670845675848,
+        "ms": 4.209335000041392
+      },
+      "trinomial AMM 200": {
+        "error": -0.0004490393509311019,
+        "ms": 4.423579999865979
+      },
+      "BAW": {
+        "error": 0.022998290245292097,
+        "ms": 3.8283799999589974
+      },
+      "BS2002": {
+        "error": -0.04121008743299903,
+        "ms": 4.365676000134044
+      }
+    },
+    {
+      "moneyness": 1.0,
+      "reference_pde_3000": 26.259250465482076,
+      "ALO": {
+        "error": 5.8970729924112675e-05,
+        "ms": 19.380517999934455
+      },
+      "PDE 400": {
+        "error": -0.0019905732566449785,
+        "ms": 82.88837200007038
+      },
+      "LR tree 1001": {
+        "error": 0.0005734066229940993,
+        "ms": 28.599858999996286
+      },
+      "trinomial 200": {
+        "error": -0.03374487390139791,
+        "ms": 3.6806479999995645
+      },
+      "trinomial AMM 200": {
+        "error": -0.011200695893194279,
+        "ms": 3.8000700001248333
+      },
+      "BAW": {
+        "error": -0.046983949608183195,
+        "ms": 3.8294850000966107
+      },
+      "BS2002": {
+        "error": -0.12805786482898185,
+        "ms": 4.321531999949002
+      }
+    },
+    {
+      "moneyness": 1.1,
+      "reference_pde_3000": 70.83180467030046,
+      "ALO": {
+        "error": 2.5136769579603424e-05,
+        "ms": 21.465841000008368
+      },
+      "PDE 400": {
+        "error": -0.0011973766768420546,
+        "ms": 62.471197999911965
+      },
+      "LR tree 1001": {
+        "error": -0.0016518650719632433,
+        "ms": 19.377522000013414
+      },
+      "trinomial 200": {
+        "error": -0.007720584659949736,
+        "ms": 3.241422999963106
+      },
+      "trinomial AMM 200": {
+        "error": -0.006646965490787693,
+        "ms": 2.5461350001023675
+      },
+      "BAW": {
+        "error": -0.21060533479843002,
+        "ms": 2.3183959999641957
+      },
+      "BS2002": {
+        "error": -0.09523463880496763,
+        "ms": 3.497822999861455
+      }
+    }
+  ],
+  "implied_trinomial_spx": {
+    "steps": 40,
+    "seconds": 0.24805633300002228,
+    "max_repricing_error_at_node_strikes_80_115": 149.87074017292426,
+    "overwritten_nodes_with_weight": 1013,
+    "local_vol_at_t": 0.13013698630136986,
+    "nodes": [
+      0.882,
+      0.92,
+      0.959,
+      1.0,
+      1.043,
+      1.087
+    ],
+    "tree_local_vol": [
+      0.4461,
+      0.3282,
+      0.2661,
+      0.1343,
+      0.4242,
+      0.4242
+    ],
+    "dupire_local_vol": [
+      0.3881,
+      0.3346,
+      0.2728,
+      0.2029,
+      0.1397,
+      0.1219
+    ],
+    "max_abs_diff_vol_pts": 30.235982809668222
+  }
+}
