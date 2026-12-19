@@ -176,16 +176,16 @@ This is where views are formed: is volatility rich or cheap, is skew too steep, 
 
 - [x] [core] Cash Greeks: dollar delta, dollar gamma, vega per vol point, theta per day
 - [x] [core] Book aggregation over hundreds of positions; netting
-- [ ] [adv] Vega bucketing by expiry; normalized vega (√T weighting); vega by strike or delta (skew risk)
-- [ ] [adv] Shadow Greeks: smile-adjusted delta and gamma
+- [x] [adv] Vega bucketing by expiry; normalized vega (√T weighting); vega by strike or delta (skew risk)
+- [x] [adv] Shadow Greeks: smile-adjusted delta and gamma
 - [x] [core] Scenario grids spot x vol
-- [ ] [adv] Surface shift scenarios from PCA (parallel, tilt, twist)
+- [x] [adv] Surface shift scenarios from PCA (parallel, tilt, twist)
 - [x] [adv] Historical stress replays: 2008, 2015, February 2018 (Volmageddon), March 2020, 2022 (1987 needs pre-2004 data)
 - [x] [adv] VaR and Expected Shortfall of an options book: delta-gamma vs full revaluation
-- [ ] [adv] VaR backtesting (Kupiec, Christoffersen)
+- [x] [adv] VaR backtesting (Kupiec, Christoffersen)
 - [x] [core] Daily P&L explain (Greeks Taylor vs full revaluation), unexplained P&L monitoring
-- [ ] [expert] FRTB P&L attribution test (Spearman, Kolmogorov-Smirnov)
-- [ ] [adv] Risk limits; margin concepts (SPAN, portfolio margin)
+- [x] [expert] FRTB P&L attribution test (Spearman, Kolmogorov-Smirnov)
+- [x] [adv] Risk limits; margin concepts (SPAN, portfolio margin)
 
 **Observe:** where a short-vol book loses in each historical stress; delta-gamma VaR error on a short-gamma book; P&L explain residual with and without second order terms.
 
