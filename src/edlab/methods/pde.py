@@ -40,12 +40,48 @@ def _banded(lower, diag, upper, theta, dt):
     return ab
 
 
-def _solve_step(S, V, dt, theta, coef, bc_new, obstacle=None, method="penalty", omega=1.2, tol=1e-10):
+def brennan_schwartz(ab, rhs, g):
+    a_l, a_d, a_u = ab[2, :-1], ab[1], ab[0, 1:]
+    n = len(a_d)
+    put_like = g[0] >= g[-1]
+    if not put_like:
+        a_l, a_u = a_u[::-1], a_l[::-1]
+        a_d, rhs, g = a_d[::-1], rhs[::-1], g[::-1]
+    d = a_d.copy()
+    b = rhs.copy()
+    for i in range(n - 2, -1, -1):
+        m = a_u[i] / d[i + 1]
+        d[i] -= m * a_l[i]
+        b[i] -= m * b[i + 1]
+    x = np.empty(n)
+    x[0] = max(b[0] / d[0], g[0])
+    for i in range(1, n):
+        x[i] = max((b[i] - a_l[i - 1] * x[i - 1]) / d[i], g[i])
+    return x if put_like else x[::-1]
+
+
+def _solve_step(S, V, dt, theta, coef, bc_new, obstacle=None, method="penalty", omega=1.2, tol=1e-10, state=None):
     lower, diag, upper = coef
     rhs = V[1:-1] + (1.0 - theta) * dt * _apply(lower, diag, upper, V)
     rhs[0] += theta * dt * lower[0] * bc_new[0]
     rhs[-1] += theta * dt * upper[-1] * bc_new[1]
     ab = _banded(lower, diag, upper, theta, dt)
+    if obstacle is not None and method == "ikonen_toivanen":
+        g = obstacle[1:-1]
+        lam = state.get("lambda", np.zeros_like(g)) if state is not None else np.zeros_like(g)
+        u_tilde = solve_banded((1, 1), ab, rhs + dt * lam)
+        x = np.maximum(u_tilde - dt * lam, g)
+        if state is not None:
+            state["lambda"] = np.maximum(0.0, lam + (g - u_tilde) / dt)
+        out = np.empty_like(V)
+        out[1:-1] = x
+        out[0], out[-1] = bc_new
+        return out
+    if obstacle is not None and method == "brennan_schwartz":
+        out = np.empty_like(V)
+        out[1:-1] = brennan_schwartz(ab, rhs, obstacle[1:-1])
+        out[0], out[-1] = bc_new
+        return out
     x = solve_banded((1, 1), ab, rhs)
     if obstacle is not None:
         g = obstacle[1:-1]
@@ -152,6 +188,7 @@ def black_scholes_pde(S0, K, T, r, vol, q=0.0, kind="call", american=False, n_sp
         return lo_val, hi_val
 
     obstacle = payoff if american else None
+    it_state = {}
     applied = set()
     prev = V
     tau = 0.0
@@ -165,7 +202,7 @@ def black_scholes_pde(S0, K, T, r, vol, q=0.0, kind="call", american=False, n_sp
             coef = _coefficients(S, 0.5 * sig ** 2 * S[1:-1] ** 2, (r - q) * S[1:-1], r)
             th = 1.0 if sub == 2 else theta
             prev = V
-            V = _solve_step(S, V, h, th, coef, boundary(tau + h), obstacle, american_method)
+            V = _solve_step(S, V, h, th, coef, boundary(tau + h), obstacle, american_method, state=it_state)
             tau += h
         step += 1
         for idx_div, (td, D) in enumerate(divs):

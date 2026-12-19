@@ -62,9 +62,9 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 - [x] [core] Explicit, implicit and Crank-Nicolson schemes; von Neumann stability
 - [x] [adv] Rannacher smoothing; non-uniform grids concentrated at the strike and barriers
 - [x] [adv] American options: PSOR, penalty method
-- [ ] [adv] American options: Brennan-Schwartz, Ikonen-Toivanen operator splitting
+- [x] [adv] American options: Brennan-Schwartz, Ikonen-Toivanen operator splitting
 - [x] [adv] Barriers on the grid; discrete dividends as jump conditions
-- [ ] [expert] 2D PDE for Heston with ADI schemes (Douglas, Craig-Sneyd, Hundsdorfer-Verwer)
+- [x] [expert] 2D PDE for Heston with ADI schemes (Douglas, Craig-Sneyd, Hundsdorfer-Verwer)
 - [x] [expert] Forward PDE (Fokker-Planck / Dupire) to price all strikes in one solve
 - [x] [core] Greeks from the grid
 
@@ -74,7 +74,7 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 
 - [x] [core] Exact GBM simulation; Euler, Milstein and log-Euler schemes; weak vs strong error
 - [x] [adv] Heston simulation: full truncation Euler, Andersen QE scheme
-- [ ] [expert] Heston simulation: Broadie-Kaya exact scheme
+- [x] [expert] Heston simulation: Broadie-Kaya exact scheme
 - [x] [core] Variance reduction: antithetic, control variates (single, multiple, regression-based)
 - [x] [adv] Importance sampling for deep out-of-the-money options, stratification, moment matching, conditional Monte Carlo
 - [x] [adv] Quasi-Monte Carlo: scrambled Sobol, Brownian bridge construction, randomized QMC error bars (Halton and PCA still to do)
@@ -82,7 +82,7 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 - [x] [core] Multi-asset: Cholesky; repairing a non positive-definite correlation matrix (Higham)
 - [x] [adv] Discrete vs continuous barrier: Brownian bridge crossing probability, Broadie-Glasserman-Kou correction
 - [x] [adv] Monte Carlo Greeks: bump with common random numbers, pathwise, likelihood ratio, mixed estimators
-- [ ] [expert] Adjoint algorithmic differentiation (AAD) for all Greeks at once
+- [x] [expert] Adjoint algorithmic differentiation (AAD) for all Greeks at once
 - [ ] [adv] Performance: vectorization, Numba, a C++ kernel through pybind11
 
 **Observe:** error vs CPU time for each variance reduction; QMC vs MC convergence rate; Longstaff-Schwartz bias vs the PDE price; Greeks noise by estimator.
@@ -91,7 +91,7 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 
 - [x] [adv] Characteristic functions: Black-Scholes, Merton, Heston, Bates, Variance Gamma, NIG, CGMY
 - [x] [adv] Carr-Madan FFT
-- [ ] [adv] Fractional FFT
+- [x] [adv] Fractional FFT
 - [x] [adv] COS method (Fang-Oosterlee), Lewis formula
 - [x] [adv] Pricing a full strike strip in one pass; use inside calibration loops
 
