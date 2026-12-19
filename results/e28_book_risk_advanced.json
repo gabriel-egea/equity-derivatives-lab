@@ -1,0 +1,368 @@
+{
+  "book_legs": [
+    {
+      "moneyness": 0.95,
+      "expiry_index": 0,
+      "kind": "put",
+      "contracts": -300
+    },
+    {
+      "moneyness": 0.9,
+      "expiry_index": 1,
+      "kind": "put",
+      "contracts": -400
+    },
+    {
+      "moneyness": 1.0,
+      "expiry_index": 1,
+      "kind": "call",
+      "contracts": -150
+    },
+    {
+      "moneyness": 1.0,
+      "expiry_index": 1,
+      "kind": "put",
+      "contracts": -150
+    },
+    {
+      "moneyness": 1.05,
+      "expiry_index": 1,
+      "kind": "call",
+      "contracts": 200
+    },
+    {
+      "moneyness": 0.85,
+      "expiry_index": 2,
+      "kind": "put",
+      "contracts": 250
+    },
+    {
+      "moneyness": 1.0,
+      "expiry_index": 2,
+      "kind": "call",
+      "contracts": 300
+    },
+    {
+      "moneyness": 1.1,
+      "expiry_index": 2,
+      "kind": "call",
+      "contracts": -200
+    },
+    {
+      "moneyness": 0.8,
+      "expiry_index": 3,
+      "kind": "put",
+      "contracts": -200
+    },
+    {
+      "moneyness": 1.0,
+      "expiry_index": 3,
+      "kind": "call",
+      "contracts": 150
+    },
+    {
+      "moneyness": 1.0,
+      "expiry_index": 3,
+      "kind": "put",
+      "contracts": 150
+    }
+  ],
+  "book_value_usd": -208979696.67937887,
+  "stock_hedge_units": -31785.80714753983,
+  "shadow_greeks_usd": {
+    "R=0.0": {
+      "dollar_delta": -7796678.771497682,
+      "dollar_gamma_1pct": -22243.64730529487
+    },
+    "R=1.0": {
+      "dollar_delta": -37.02251706272364,
+      "dollar_gamma_1pct": -48265.43175149709
+    },
+    "R=1.5": {
+      "dollar_delta": 3897756.776830647,
+      "dollar_gamma_1pct": -63808.97083436139
+    },
+    "R=2.1": {
+      "dollar_delta": 8574516.828113701,
+      "dollar_gamma_1pct": -84689.91388217549
+    }
+  },
+  "theta_per_day_usd": 97766.03329938371,
+  "vega_by_expiry_usd_per_pt": {
+    "0.088y": -191293.45529642887,
+    "0.260y": -573826.4678964857,
+    "0.507y": 618819.1862597596,
+    "1.008y": 477615.95136567485
+  },
+  "total_vega_usd_per_pt": 331315.21443251986,
+  "normalized_vega_3m_usd_per_pt": -212978.74734598928,
+  "vega_by_delta_usd_per_pt": {
+    "10d call": -71503.28995585442,
+    "25d call": -20278.792064497247,
+    "ATM": 883969.0409751376,
+    "25d put": -256027.05856817774,
+    "10d put": -200574.46993538179
+  },
+  "pca": {
+    "explained": [
+      0.9607126269179229,
+      0.03334891067847669,
+      0.004852768041951353
+    ],
+    "loadings": [
+      [
+        0.7831181683528968,
+        0.57918479022655,
+        -0.2263957329842277
+      ],
+      [
+        0.49023230839871845,
+        -0.3562056119296702,
+        0.7818940559289478
+      ],
+      [
+        0.31166270371933696,
+        -0.5483168230989455,
+        -0.3121807683394825
+      ],
+      [
+        0.22195625088746707,
+        -0.48683796309112554,
+        -0.4898263215349742
+      ]
+    ],
+    "daily_sd_scores_pts": [
+      3.7587472192811306,
+      0.7003049509331022,
+      0.2671413626269578
+    ]
+  },
+  "pca_scenarios_2sd": {
+    "level+": {
+      "vol_moves_pts_9d_30d_3m_6m": [
+        5.887086475329966,
+        3.685318651990905,
+        2.342922641917393,
+        1.6685548816506635
+      ],
+      "pnl_usd": -223860.40372627322
+    },
+    "level-": {
+      "vol_moves_pts_9d_30d_3m_6m": [
+        -5.887086475329966,
+        -3.685318651990905,
+        -2.342922641917393,
+        -1.6685548816506635
+      ],
+      "pnl_usd": 108730.54470000789
+    },
+    "slope+": {
+      "vol_moves_pts_9d_30d_3m_6m": [
+        0.8112119522016064,
+        -0.49890510716900666,
+        -0.767977971792203,
+        -0.6818700717098041
+      ],
+      "pnl_usd": -224662.8282664111
+    },
+    "slope-": {
+      "vol_moves_pts_9d_30d_3m_6m": [
+        -0.8112119522016064,
+        0.49890510716900666,
+        0.767977971792203,
+        0.6818700717098041
+      ],
+      "pnl_usd": 214287.73426113185
+    },
+    "curvature+": {
+      "vol_moves_pts_9d_30d_3m_6m": [
+        -0.12095932920467098,
+        0.4177524870615558,
+        -0.16679279168028002,
+        -0.26170574197080676
+      ],
+      "pnl_usd": -267421.1914657848
+    },
+    "curvature-": {
+      "vol_moves_pts_9d_30d_3m_6m": [
+        0.12095932920467098,
+        -0.4177524870615558,
+        0.16679279168028002,
+        0.26170574197080676
+      ],
+      "pnl_usd": 265707.81990857795
+    }
+  },
+  "parallel_scenarios": {
+    "-2 pt": -733681.3090581913,
+    "+2 pt": 642170.9195797332,
+    "+5 pt": 1471249.298075214
+  },
+  "var_backtest": {
+    "days": 3759,
+    "historical_simulation_99": {
+      "exceptions": 55,
+      "expected": 37.59,
+      "kupiec": {
+        "exceptions": 55,
+        "expected": 37.59000000000003,
+        "lr": 7.1270411565565155,
+        "p_value": 0.007592992449994007
+      },
+      "christoffersen": {
+        "lr_independence": 29.697633127199424,
+        "p_value": 5.049643769794443e-08,
+        "p_exception_after_exception": 0.16363636363636364,
+        "p_exception_after_quiet": 0.012422360248447204,
+        "transitions": [
+          3657,
+          46,
+          46,
+          9
+        ]
+      },
+      "conditional_coverage_p": 1.0083785029202375e-08,
+      "last_250_days": {
+        "exceptions": 4,
+        "traffic_light": [
+          "green",
+          0.0
+        ]
+      },
+      "exceptions_by_year": {
+        "2012": 0,
+        "2013": 3,
+        "2014": 4,
+        "2015": 6,
+        "2016": 3,
+        "2017": 2,
+        "2018": 6,
+        "2019": 1,
+        "2020": 6,
+        "2021": 1,
+        "2022": 7,
+        "2023": 0,
+        "2024": 8,
+        "2025": 4,
+        "2026": 4
+      }
+    },
+    "parametric_ewma_normal_99": {
+      "exceptions": 81,
+      "kupiec": {
+        "exceptions": 81,
+        "expected": 37.59000000000003,
+        "lr": 38.05755299821624,
+        "p_value": 6.868829949269184e-10
+      },
+      "christoffersen": {
+        "lr_independence": 6.775914680238543,
+        "p_value": 0.00923961280957708,
+        "p_exception_after_exception": 0.07407407407407407,
+        "p_exception_after_quiet": 0.020397062822953494,
+        "transitions": [
+          3602,
+          75,
+          75,
+          6
+        ]
+      }
+    }
+  },
+  "worst_days": [
+    {
+      "date": "20200316",
+      "spx_return_pct": -12.765214115647325,
+      "vix_change_pts": 24.859999999999992,
+      "pnl_usd": -12461842.961170524,
+      "var_hs_usd": 4549231.975112938
+    },
+    {
+      "date": "20200312",
+      "spx_return_pct": -9.994485184600743,
+      "vix_change_pts": 21.57,
+      "pnl_usd": -9172146.137720253,
+      "var_hs_usd": 1919669.6715973727
+    },
+    {
+      "date": "20250409",
+      "spx_return_pct": 9.089490164871481,
+      "vix_change_pts": -18.709999999999997,
+      "pnl_usd": -7226994.64351139,
+      "var_hs_usd": 2439284.0172049385
+    },
+    {
+      "date": "20200313",
+      "spx_return_pct": 8.88083564407466,
+      "vix_change_pts": -17.64,
+      "pnl_usd": -6152381.529670348,
+      "var_hs_usd": 2885367.406782378
+    },
+    {
+      "date": "20200309",
+      "spx_return_pct": -7.901039484826663,
+      "vix_change_pts": 12.519999999999998,
+      "pnl_usd": -5495139.5272217225,
+      "var_hs_usd": 1254870.2483124074
+    }
+  ],
+  "pla": {
+    "last_250_days": {
+      "rtpl_parallel_vol_full_reval": {
+        "spearman": -0.4024741515864253,
+        "ks": 0.2839999999999999,
+        "zone": "red"
+      },
+      "rtpl_delta_gamma_vega": {
+        "spearman": -0.40652772044352703,
+        "ks": 0.2839999999999999,
+        "zone": "red"
+      },
+      "rtpl_bucketed_vega_taylor": {
+        "spearman": 0.9122085153362454,
+        "ks": 0.09599999999999997,
+        "zone": "amber"
+      }
+    },
+    "rolling_windows_quarterly_step": {
+      "parallel": {
+        "green": 0,
+        "amber": 0,
+        "red": 60
+      },
+      "taylor": {
+        "green": 0,
+        "amber": 0,
+        "red": 60
+      },
+      "bucketed": {
+        "green": 20,
+        "amber": 31,
+        "red": 9
+      }
+    }
+  },
+  "margin_book": {
+    "reg_t_strategy_sum_of_shorts": 123827757.58691351,
+    "portfolio_margin": 3700781.2094622254,
+    "portfolio_margin_with_vol": 4191353.7872547805,
+    "span_like": 6136452.5650837775
+  },
+  "margin_single_short_put": {
+    "strike": 6650,
+    "premium_usd": 15319.398209958106,
+    "reg_t": 86296.89820995809,
+    "portfolio_margin": 21656.30875480944,
+    "portfolio_margin_with_vol": 28204.438867423763,
+    "span_like": 22370.145631141357
+  },
+  "limit_utilization": {
+    "vega_total": 0.16565760721625994,
+    "gamma_1pct": 0.09653086350299418
+  },
+  "hpl_stats": {
+    "mean": 25105.061927401504,
+    "sd": 476449.33797192725,
+    "skew": -10.641594807345829
+  }
+}
