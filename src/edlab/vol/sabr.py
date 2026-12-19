@@ -66,3 +66,71 @@ def sabr_density(F, K_grid, T, params, df=1.0, formula=obloj):
     C = black_price(F, K, T, v, df, "call")
     dens = np.gradient(np.gradient(C, K), K) / df
     return dens
+
+
+def normal_sabr_vol(F, K, T, alpha, rho, nu):
+    K = np.asarray(K, float)
+    z = nu / alpha * (F - K)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        x = np.log((np.sqrt(1 - 2 * rho * z + z * z) + z - rho) / (1 - rho))
+        zx = np.where(np.abs(z) < 1e-8, 1.0 - 0.5 * rho * z, z / x)
+    return alpha * zx * (1 + (2 - 3 * rho ** 2) / 24 * nu ** 2 * T)
+
+
+def fit_normal_sabr(F, K, T, normal_vols, weights=None):
+    K, v = np.asarray(K, float), np.asarray(normal_vols, float)
+    w = np.ones_like(K) if weights is None else np.sqrt(np.asarray(weights, float))
+    atm = float(np.interp(F, K, v))
+
+    def resid(p):
+        return (normal_sabr_vol(F, K, T, *p) - v) * w
+
+    best = None
+    for rho0 in (-0.7, -0.3, 0.0):
+        for nu0 in (0.3, 1.0, 3.0):
+            r = least_squares(resid, [atm, rho0, nu0], bounds=([1e-6, -0.999, 1e-4], [10 * atm, 0.999, 50.0]))
+            if best is None or r.cost < best.cost:
+                best = r
+    return {"alpha": float(best.x[0]), "rho": float(best.x[1]), "nu": float(best.x[2])}
+
+
+def simulate_sabr(F0, T, alpha, beta, rho, nu, n_steps, n_paths, seed=0):
+    rng = np.random.default_rng(seed)
+    dt = T / n_steps
+    half = n_paths // 2
+    F = np.full(2 * half, float(F0))
+    a = np.full(2 * half, float(alpha))
+    alive = np.ones(2 * half, bool)
+    for _ in range(n_steps):
+        z1 = rng.standard_normal(half)
+        z2 = rng.standard_normal(half)
+        z1, z2 = np.concatenate([z1, -z1]), np.concatenate([z2, -z2])
+        w2 = rho * z1 + math.sqrt(1 - rho * rho) * z2
+        a_new = a * np.exp(nu * math.sqrt(dt) * w2 - 0.5 * nu * nu * dt)
+        if beta == 1.0:
+            F = F * np.exp(a * math.sqrt(dt) * z1 - 0.5 * a ** 2 * dt)
+        else:
+            F = np.where(alive, F + a * np.maximum(F, 0.0) ** beta * math.sqrt(dt) * z1, 0.0)
+            alive &= F > 0
+            F = np.maximum(F, 0.0)
+        a = a_new
+    return F
+
+
+def sabr_backbone(F_grid, alpha, beta):
+    F_grid = np.asarray(F_grid, float)
+    return alpha * F_grid ** (beta - 1.0)
+
+
+def bartlett_delta(F, K, T, params, formula=obloj, h=1e-4, df=1.0, kind="call"):
+    from edlab.formulas.black import black_price
+    a, b, r, n = params["alpha"], params["beta"], params["rho"], params["nu"]
+    dF = h * F
+
+    def price(f, alpha):
+        return black_price(f, K, T, formula(f, K, T, alpha, b, r, n), df, kind)
+
+    sticky_alpha = (price(F + dF, a) - price(F - dF, a)) / (2 * dF)
+    da = a * h
+    dvda = (price(F, a + da) - price(F, a - da)) / (2 * da)
+    return sticky_alpha + dvda * r * n / F ** b

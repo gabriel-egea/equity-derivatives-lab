@@ -156,14 +156,14 @@ This is where views are formed: is volatility rich or cheap, is skew too steep, 
 
 ## Part 9. Local, stochastic and jump models
 
-- [ ] [adv] Dupire local volatility from an arbitrage-free SVI surface; pricing under local vol by PDE and Monte Carlo
-- [ ] [expert] Andreasen-Huge local vol calibration
+- [x] [adv] Dupire local volatility from an arbitrage-free SVI surface; pricing under local vol by PDE and Monte Carlo
+- [x] [expert] Andreasen-Huge local vol calibration
 - [x] [adv] Heston: calibration with COS across expiries, Feller condition
 - [ ] [adv] Heston: parameter stability over time (needs a chain history)
 - [x] [adv] Bates and SVJ (stochastic vol with jumps), single-expiry calibration
-- [ ] [adv] SABR dynamics vs SABR as a smile formula; normal SABR
+- [x] [adv] SABR dynamics vs SABR as a smile formula; normal SABR
 - [x] [adv] Merton jump diffusion; Variance Gamma, NIG, CGMY
-- [ ] [adv] Kou double-exponential jumps
+- [x] [adv] Kou double-exponential jumps
 - [ ] [expert] Bergomi forward variance models
 - [ ] [expert] Local-stochastic volatility with leverage function (particle method of Guyon and Henry-Labordère)
 - [x] [expert] The ATM skew power law measured on the SPX (T^-0.42)

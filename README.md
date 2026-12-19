@@ -30,6 +30,7 @@ Each module answers a concrete trading question with a measured result and the t
 | 1-2 (adv) | Dividends and American methods | escrowed model misprices a 1y SPY call by $0.34, exercise SPY Jan calls ≤ 625 before the 18 Dec ex-date, ALO exact to 10⁻⁵ in 15 ms, implied trees fail on the SPX skew ([doc](docs/21_dividends_and_american_methods.md)) |
 | 6 (adv) | Implied vol conventions | IV solver in 3 iterations (37x faster), de-americanization removes a 3.2-pt bias on 110% puts, ATM and 25-delta conventions on the SPX ([doc](docs/22_implied_vol_conventions.md)) |
 | 7 | Surface construction methods | SABR (Hagan, Obloj), vanna-volga, delta polynomials, eSSVI, Fengler repair of 266 raw-quote arbitrages inside the spread, butterfly-free SVI, Lee tails ([doc](docs/23_surface_construction_methods.md)) |
+| 9 | Local vol, SABR dynamics, Kou | Dupire LV from arbitrage-free SVI, Andreasen-Huge fit to 0.01-0.06 vol pts in 0.08 s, SABR formula vs model, normal SABR, skew-stickiness ratio 1.5 from 20 years of VIX, Kou vs Merton ([doc](docs/24_local_vol_sabr_dynamics_kou.md)) |
 | 1 | Closed forms | Black-Scholes-Merton, Black-76, Bachelier and 15 Greeks done ([doc](docs/01_black_family.md)) |
 | 17 | Engineering and validation | 929 tests on Python 3.10 and 3.12 in CI; every module mutation-checked (a deliberately broken formula must fail a test) |
 

@@ -114,3 +114,7 @@ def carr_madan_fft(phi, F, T, df=1.0, alpha=1.5, N=4096, eta=0.25):
 def fft_price(phi, F, K, T, df=1.0, **kw):
     strikes, calls = carr_madan_fft(phi, F, T, df, **kw)
     return np.interp(np.log(np.atleast_1d(K)), np.log(strikes), calls)
+
+
+def cf_kou(vol, lam, p, eta1, eta2, T):
+    return _levy(lambda u: -0.5 * vol ** 2 * u ** 2 + lam * (p * eta1 / (eta1 - 1j * u) + (1 - p) * eta2 / (eta2 + 1j * u) - 1.0), T)
