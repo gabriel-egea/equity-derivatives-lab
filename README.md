@@ -25,6 +25,7 @@ Each module answers a concrete trading question with a measured result and the t
 | 7-9 | SPX surface | four expiries, spot-free implied dividends (1.0-1.7%), SVI arbitrage across strikes and maturities, SSVI, ATM skew ∝ T^-0.42 (H ≈ 0.08), joint Heston/Bates fail the short end ([doc](docs/16_spx_volatility_surface.md)) |
 | 13 | Volatility strategies | VIX rebuilt from the chain (24.44 vs 24.61), variance 4-5 pts over ATM, short variance 2004-2026 (skew −4.9), tail hedge cost, deflated Sharpe ([doc](docs/17_volatility_strategies.md)) |
 | 14-15 | Exotics and structured products | local vol (SSVI), Heston, Bates on the same SPX surface: autocall coupon 7.1% to 9.1%, cliquet 2.2x apart between smile models, 60% knock-in ≈ 9.5% vs 0.7% under flat vol ([doc](docs/18_exotics_and_structured_products_across_models.md)) |
+| 8 (adv) | Term structure, skew, vol of vol | VIX curve inverted 7.7% of days, one factor explains 95% of curve moves, implied skewness −2.8 vs realized −1.7, EGARCH beats GARCH, 13% of variance overnight ([doc](docs/19_term_structure_skew_vol_of_vol.md)) |
 | 1 | Closed forms | Black-Scholes-Merton, Black-76, Bachelier and 15 Greeks done ([doc](docs/01_black_family.md)) |
 | 17 | Engineering and validation | 929 tests on Python 3.10 and 3.12 in CI; every module mutation-checked (a deliberately broken formula must fail a test) |
 
