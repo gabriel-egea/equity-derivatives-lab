@@ -134,20 +134,23 @@ A trader reads the forward, the dividends and the borrow out of the options befo
 This is where views are formed: is volatility rich or cheap, is skew too steep, is an event mispriced.
 
 - [x] [core] Realized volatility estimators: close-to-close, Parkinson, Garman-Klass, Rogers-Satchell, Yang-Zhang; efficiency and bias
-- [ ] [adv] Intraday realized variance, bipower variation (jump detection), realized kernels (microstructure noise)
+- [x] [adv] Intraday realized variance, bipower variation (jump detection)
+- [ ] [adv] Realized kernels (microstructure noise)
 - [x] [adv] Volatility forecasting: EWMA, GARCH(1,1), HAR-RV; implied vol as a forecast (Mincer-Zarnowitz regressions)
-- [ ] [adv] GJR-GARCH and EGARCH (leverage effect in the variance equation)
+- [x] [adv] GJR-GARCH and EGARCH (leverage effect in the variance equation)
 - [x] [core] Volatility cones, IV rank and IV percentile
 - [x] [core] Variance risk premium: implied vs subsequently realized, by maturity, conditional on regime, tail behaviour
-- [ ] [core] Skew metrics: 25-delta and 10-delta risk reversals and butterflies, skew slope, skew term structure and its 1/√T scaling, CBOE SKEW index
-- [ ] [adv] Implied vs realized skewness; spot-vol correlation and vol beta (leverage effect)
-- [ ] [core] Term structure: contango vs backwardation, inversion in sell-offs
+- [x] [core] Skew metrics: 25-delta and 10-delta risk reversals and butterflies, skew slope, skew term structure and its 1/√T scaling, CBOE SKEW index
+- [x] [adv] Implied vs realized skewness; spot-vol correlation and vol beta (leverage effect)
+- [x] [core] Term structure: contango vs backwardation, inversion in sell-offs
 - [ ] [adv] Event volatility: extracting the implied earnings move from the term structure, comparison with historical earnings moves
-- [ ] [adv] Surface dynamics: PCA of daily surface changes (level, slope, curvature)
-- [ ] [adv] Smile dynamics: sticky strike vs sticky delta vs sticky moneyness, skew stickiness ratio, minimum variance delta (Hull-White)
-- [ ] [adv] Vol of vol: VVIX, smile convexity
+- [x] [adv] Term-structure dynamics: PCA of daily VIX curve changes (level, slope, curvature)
+- [ ] [adv] PCA of full daily surfaces (needs a chain history)
+- [x] [adv] Smile dynamics: skew stickiness ratio, minimum variance delta (doc 09)
+- [x] [adv] Vol of vol: VVIX, smile convexity
 - [ ] [adv] Implied correlation from index and constituent vols; realized correlation; dispersion
-- [ ] [expert] Intraday volatility seasonality; 0DTE dynamics
+- [x] [expert] Intraday volatility seasonality
+- [ ] [expert] 0DTE dynamics
 
 **Observe:** sign, size and tails of the variance risk premium; earnings moves priced vs realized; how ATM vol moves per 1% spot move; the three principal components of surface moves.
 
