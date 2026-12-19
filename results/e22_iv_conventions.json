@@ -1,0 +1,162 @@
+{
+  "solver_benchmark": {
+    "rational Householder (this doc)": {
+      "cases": 20000,
+      "failures": 0,
+      "max_relative_error": 7.439781030650194e-07,
+      "p99_relative_error": 3.625659590677485e-09,
+      "median_iterations": 3.0,
+      "share_within_3_iterations": 0.9968,
+      "max_iterations": 12,
+      "microseconds_per_call": 19.840652750008303
+    },
+    "Newton in a bracket (doc 03)": {
+      "cases": 20000,
+      "failures": 0,
+      "max_relative_error": 7.439782007825521e-07,
+      "p99_relative_error": 3.625659419169677e-09,
+      "median_iterations": 7.0,
+      "share_within_3_iterations": 0.0005,
+      "max_iterations": 16,
+      "microseconds_per_call": 747.0563073999983
+    }
+  },
+  "conventions_spx_march_2027": {
+    "spot": 6988.5,
+    "forward": 7076.068865184298,
+    "rate": 0.04783778261090547,
+    "dividend_yield": -6.292623381025375e-06,
+    "atm": {
+      "spot": {
+        "strike": 6988.5,
+        "vol": 0.20221036306981363
+      },
+      "forward": {
+        "strike": 7076.068865184298,
+        "vol": 0.19485450843959518
+      },
+      "dns": {
+        "strike": 7110.116117545382,
+        "vol": 0.19205396060597982
+      },
+      "dns-pa": {
+        "strike": 7040.114223063003,
+        "vol": 0.1978490360685323
+      }
+    },
+    "delta_25": {
+      "spot": {
+        "put25_strike": 6563.622936579412,
+        "put25_vol": 0.24030668640807565,
+        "call25_strike": 7508.872271986894,
+        "call25_vol": 0.16253420423797332,
+        "rr25_vol_pts": -7.777248217010232
+      },
+      "forward": {
+        "put25_strike": 6563.624189486643,
+        "put25_vol": 0.24030656948339083,
+        "call25_strike": 7508.871596327573,
+        "call25_vol": 0.16253424787105308,
+        "rr25_vol_pts": -7.7772321612337745
+      },
+      "spot-pa": {
+        "put25_strike": 6506.3009340417175,
+        "put25_vol": 0.2456786305247098,
+        "call25_strike": 7487.944504673378,
+        "call25_vol": 0.16389812997399383,
+        "rr25_vol_pts": -8.178050055071598
+      },
+      "forward-pa": {
+        "put25_strike": 6506.302186376674,
+        "put25_vol": 0.2456785126821645,
+        "call25_strike": 7487.943787068512,
+        "call25_vol": 0.16389817716472868,
+        "rr25_vol_pts": -8.178033551743583
+      }
+    }
+  },
+  "de_americanization_spy": {
+    "spy_spot": 702.6,
+    "rate": 0.0391,
+    "dividend_yield": 0.012,
+    "puts": [
+      {
+        "strike_over_spot": 0.8,
+        "true_vol": 0.33281811118900434,
+        "american_put": 4.291032105709921,
+        "naive_european_iv": 0.3332229669315855,
+        "naive_bias_vol_pts": 0.0404855742581145,
+        "de_americanized_vol": 0.3328181111890041,
+        "error_after_de_americanization_vol_pts": -2.220446049250313e-14
+      },
+      {
+        "strike_over_spot": 0.9,
+        "true_vol": 0.2630632573213835,
+        "american_put": 10.055702708001062,
+        "naive_european_iv": 0.2638799451514837,
+        "naive_bias_vol_pts": 0.08166878301001934,
+        "de_americanized_vol": 0.2630632573213195,
+        "error_after_de_americanization_vol_pts": -6.4004357369640275e-12
+      },
+      {
+        "strike_over_spot": 0.95,
+        "true_vol": 0.23000257327373233,
+        "american_put": 16.010094057999172,
+        "naive_european_iv": 0.23137032006516034,
+        "naive_bias_vol_pts": 0.13677467914280095,
+        "de_americanized_vol": 0.2300025732737294,
+        "error_after_de_americanization_vol_pts": -2.942091015256665e-13
+      },
+      {
+        "strike_over_spot": 1.0,
+        "true_vol": 0.19900641469945585,
+        "american_put": 26.26021610293872,
+        "naive_european_iv": 0.20180712659278485,
+        "naive_bias_vol_pts": 0.28007118933290054,
+        "de_americanized_vol": 0.1990064146994563,
+        "error_after_de_americanization_vol_pts": 4.440892098500626e-14
+      },
+      {
+        "strike_over_spot": 1.05,
+        "true_vol": 0.17147179893653378,
+        "american_put": 43.69651894402523,
+        "naive_european_iv": 0.1793582403428079,
+        "naive_bias_vol_pts": 0.788644140627412,
+        "de_americanized_vol": 0.17147179893653391,
+        "error_after_de_americanization_vol_pts": 1.3877787807814457e-14
+      },
+      {
+        "strike_over_spot": 1.1,
+        "true_vol": 0.1498694577670408,
+        "american_put": 70.8260077953162,
+        "naive_european_iv": 0.18186988734300882,
+        "naive_bias_vol_pts": 3.200042957596802,
+        "de_americanized_vol": 0.14986945776704164,
+        "error_after_de_americanization_vol_pts": 8.326672684688674e-14
+      },
+      {
+        "strike_over_spot": 1.2,
+        "true_vol": 0.13926916512259607,
+        "american_put": 140.51999999999998,
+        "naive_european_iv": 0.2875045939491315,
+        "naive_bias_vol_pts": 14.823542882653545,
+        "de_americanized_vol": NaN,
+        "error_after_de_americanization_vol_pts": NaN
+      }
+    ],
+    "calls_otm_puts_parity_side": [
+      {
+        "strike_over_spot": 0.8,
+        "naive_bias_vol_pts": 8.907874438079944e-11
+      },
+      {
+        "strike_over_spot": 0.9,
+        "naive_bias_vol_pts": -1.3322676295501878e-13
+      },
+      {
+        "strike_over_spot": 1.0,
+        "naive_bias_vol_pts": 1.6653345369377348e-14
+      }
+    ]
+  }
+}
